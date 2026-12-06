@@ -267,23 +267,26 @@ def generate_plain_language_reason(
     """Synthesizes clinical findings into a cohesive, non-redundant plain-language explanation (NFR5)."""
     # 1. Handle Critical and High Tier Escalator Cases
     if "hypertensive_urgency" in escalators:
-        bp_str = (
-            f"{int(vitals.systolic_bp)}/{int(vitals.diastolic_bp)} mmHg"
-            if vitals.diastolic_bp
-            else f"{int(vitals.systolic_bp)} mmHg"
-        )
+        if vitals.systolic_bp is not None and vitals.diastolic_bp is not None:
+            bp_detail = f" (Blood Pressure {int(vitals.systolic_bp)}/{int(vitals.diastolic_bp)} mmHg)"
+        elif vitals.systolic_bp is not None:
+            bp_detail = f" (Blood Pressure {int(vitals.systolic_bp)} mmHg)"
+        elif vitals.diastolic_bp is not None:
+            bp_detail = f" (Blood Pressure Diastolic {int(vitals.diastolic_bp)} mmHg)"
+        else:
+            bp_detail = ""
         if "symptom_confusion" in escalators:
             return (
-                f"{tier} Risk: Emergency clinical escalation triggered by severe hypertensive crisis "
-                f"(Blood Pressure {bp_str}) accompanied by reported new acute confusion."
+                f"{tier} Risk: Emergency clinical escalation triggered by severe hypertensive crisis"
+                f"{bp_detail} accompanied by reported new acute confusion."
             )
         if "symptom_chest_pain" in escalators:
             return (
-                f"{tier} Risk: Emergency clinical escalation triggered by severe hypertensive crisis "
-                f"(Blood Pressure {bp_str}) accompanied by acute chest pain."
+                f"{tier} Risk: Emergency clinical escalation triggered by severe hypertensive crisis"
+                f"{bp_detail} accompanied by acute chest pain."
             )
         return (
-            f"{tier} Risk: Severe hypertensive urgency detected (Blood Pressure {bp_str}). "
+            f"{tier} Risk: Severe hypertensive urgency detected{bp_detail}. "
             "Immediate clinical evaluation advised."
         )
 
@@ -292,20 +295,35 @@ def generate_plain_language_reason(
     if len(red_flag_components) >= 2:
         reasons = []
         if "temperature_c" in red_flag_components:
-            reasons.append(f"hypothermia (Temperature {vitals.temperature_c} °C)")
+            if vitals.temperature_c is not None:
+                reasons.append(f"hypothermia (Temperature {vitals.temperature_c} °C)")
+            else:
+                reasons.append("hypothermia")
         if "respiration_rate" in red_flag_components:
-            desc = "tachypnea" if vitals.respiration_rate >= 25 else "bradypnea"
-            reasons.append(
-                f"severe {desc} (Respiration Rate {int(vitals.respiration_rate)} breaths/min)"
-            )
+            if vitals.respiration_rate is not None:
+                desc = "tachypnea" if vitals.respiration_rate >= 25 else "bradypnea"
+                reasons.append(
+                    f"severe {desc} (Respiration Rate {int(vitals.respiration_rate)} breaths/min)"
+                )
+            else:
+                reasons.append("severe respiratory distress")
         if "heart_rate" in red_flag_components:
-            desc = "tachycardia" if vitals.heart_rate >= 131 else "bradycardia"
-            reasons.append(f"severe {desc} (Heart Rate {int(vitals.heart_rate)} bpm)")
+            if vitals.heart_rate is not None:
+                desc = "tachycardia" if vitals.heart_rate >= 131 else "bradycardia"
+                reasons.append(f"severe {desc} (Heart Rate {int(vitals.heart_rate)} bpm)")
+            else:
+                reasons.append("severe heart rate abnormality")
         if "spo2" in red_flag_components:
-            reasons.append(f"severe hypoxemia (SpO2 {int(vitals.spo2)}%)")
+            if vitals.spo2 is not None:
+                reasons.append(f"severe hypoxemia (SpO2 {int(vitals.spo2)}%)")
+            else:
+                reasons.append("severe hypoxemia")
         if "systolic_bp" in red_flag_components:
-            desc = "hypertensive crisis" if vitals.systolic_bp >= 220 else "hypotension/shock"
-            reasons.append(f"severe {desc} (Systolic BP {int(vitals.systolic_bp)} mmHg)")
+            if vitals.systolic_bp is not None:
+                desc = "hypertensive crisis" if vitals.systolic_bp >= 220 else "hypotension/shock"
+                reasons.append(f"severe {desc} (Systolic BP {int(vitals.systolic_bp)} mmHg)")
+            else:
+                reasons.append("severe blood pressure abnormality")
 
         return (
             f"{tier} Risk: Severe multi-parameter clinical deterioration indicated by "
@@ -324,17 +342,32 @@ def generate_plain_language_reason(
         ]
         rf_desc = ""
         if rf_key == "heart_rate":
-            desc = "severe tachycardia" if vitals.heart_rate >= 131 else "severe bradycardia"
-            rf_desc = f"{desc} (Heart Rate {int(vitals.heart_rate)} bpm, Red Flag)"
+            if vitals.heart_rate is not None:
+                desc = "severe tachycardia" if vitals.heart_rate >= 131 else "severe bradycardia"
+                rf_desc = f"{desc} (Heart Rate {int(vitals.heart_rate)} bpm, Red Flag)"
+            else:
+                rf_desc = "severe heart rate abnormality (Red Flag)"
         elif rf_key == "spo2":
-            rf_desc = f"severe oxygen desaturation (SpO2 {int(vitals.spo2)}%, Red Flag)"
+            if vitals.spo2 is not None:
+                rf_desc = f"severe oxygen desaturation (SpO2 {int(vitals.spo2)}%, Red Flag)"
+            else:
+                rf_desc = "severe oxygen desaturation (Red Flag)"
         elif rf_key == "systolic_bp":
-            desc = "hypertensive crisis" if vitals.systolic_bp >= 220 else "severe hypotension"
-            rf_desc = f"{desc} (Systolic BP {int(vitals.systolic_bp)} mmHg, Red Flag)"
+            if vitals.systolic_bp is not None:
+                desc = "hypertensive crisis" if vitals.systolic_bp >= 220 else "severe hypotension"
+                rf_desc = f"{desc} (Systolic BP {int(vitals.systolic_bp)} mmHg, Red Flag)"
+            else:
+                rf_desc = "severe blood pressure abnormality (Red Flag)"
         elif rf_key == "temperature_c":
-            rf_desc = f"severe hypothermia (Temperature {vitals.temperature_c} °C, Red Flag)"
+            if vitals.temperature_c is not None:
+                rf_desc = f"severe hypothermia (Temperature {vitals.temperature_c} °C, Red Flag)"
+            else:
+                rf_desc = "severe hypothermia (Red Flag)"
         elif rf_key == "respiration_rate":
-            rf_desc = f"severe respiratory compromise (Respiration Rate {int(vitals.respiration_rate)} breaths/min, Red Flag)"
+            if vitals.respiration_rate is not None:
+                rf_desc = f"severe respiratory compromise (Respiration Rate {int(vitals.respiration_rate)} breaths/min, Red Flag)"
+            else:
+                rf_desc = "severe respiratory compromise (Red Flag)"
 
         return (
             f"{tier} Risk: Immediate clinical attention advised due to {rf_desc} "
@@ -345,19 +378,29 @@ def generate_plain_language_reason(
     if red_flag_components:
         rf_key = red_flag_components[0]
         if rf_key == "heart_rate":
-            desc = "Severe tachycardia" if vitals.heart_rate >= 131 else "Severe bradycardia"
-            return f"{tier} Risk: {desc} (Heart Rate {int(vitals.heart_rate)} bpm) triggers a single-parameter clinical safety alert."
+            if vitals.heart_rate is not None:
+                desc = "Severe tachycardia" if vitals.heart_rate >= 131 else "Severe bradycardia"
+                return f"{tier} Risk: {desc} (Heart Rate {int(vitals.heart_rate)} bpm) triggers a single-parameter clinical safety alert."
+            return f"{tier} Risk: Severe heart rate abnormality triggers a single-parameter clinical safety alert."
         if rf_key == "spo2":
-            return f"{tier} Risk: Severe hypoxemia (SpO2 {int(vitals.spo2)}%) triggers a single-parameter clinical safety alert."
+            if vitals.spo2 is not None:
+                return f"{tier} Risk: Severe hypoxemia (SpO2 {int(vitals.spo2)}%) triggers a single-parameter clinical safety alert."
+            return f"{tier} Risk: Severe hypoxemia triggers a single-parameter clinical safety alert."
         if rf_key == "systolic_bp":
-            desc = (
-                "Extreme hypertensive crisis" if vitals.systolic_bp >= 220 else "Severe hypotension"
-            )
-            return f"{tier} Risk: {desc} (Systolic BP {int(vitals.systolic_bp)} mmHg) triggers a single-parameter clinical safety alert."
+            if vitals.systolic_bp is not None:
+                desc = (
+                    "Extreme hypertensive crisis" if vitals.systolic_bp >= 220 else "Severe hypotension"
+                )
+                return f"{tier} Risk: {desc} (Systolic BP {int(vitals.systolic_bp)} mmHg) triggers a single-parameter clinical safety alert."
+            return f"{tier} Risk: Severe blood pressure abnormality triggers a single-parameter clinical safety alert."
         if rf_key == "temperature_c":
-            return f"{tier} Risk: Severe hypothermia (Temperature {vitals.temperature_c} °C) triggers a clinical safety alert."
+            if vitals.temperature_c is not None:
+                return f"{tier} Risk: Severe hypothermia (Temperature {vitals.temperature_c} °C) triggers a clinical safety alert."
+            return f"{tier} Risk: Severe hypothermia triggers a clinical safety alert."
         if rf_key == "respiration_rate":
-            return f"{tier} Risk: Severe respiratory distress (Respiration Rate {int(vitals.respiration_rate)} breaths/min) triggers a safety alert."
+            if vitals.respiration_rate is not None:
+                return f"{tier} Risk: Severe respiratory distress (Respiration Rate {int(vitals.respiration_rate)} breaths/min) triggers a safety alert."
+            return f"{tier} Risk: Severe respiratory distress triggers a safety alert."
 
     # Symptom escalators alone
     if any(e.startswith("symptom_") for e in escalators):

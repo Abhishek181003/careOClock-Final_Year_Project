@@ -369,6 +369,59 @@ def compute_drift_lead_times(
     return pd.DataFrame(rows)
 
 
+def _safe_layer1_fallback_components(r: Any) -> Tuple[str, int, int, bool, float]:
+    """Component-level Layer 1 evaluation matching home_news sub-scorers directly."""
+    comp_pts: Dict[str, int] = {}
+    params_used: List[str] = []
+    escalators: List[str] = []
+    if r.respiration_rate is not None:
+        pts = score_respiration_rate(r.respiration_rate)
+        if pts is not None:
+            comp_pts["respiration_rate"] = pts
+            params_used.append("respiration_rate")
+            if pts == 3:
+                escalators.append("news2_red_flag_respiration_rate")
+    if r.spo2 is not None:
+        pts = score_spo2_scale2(r.spo2, bool(r.on_supplemental_oxygen)) if r.spo2_scale == 2 else score_spo2_scale1(r.spo2)
+        comp_pts["spo2"] = pts
+        params_used.append("spo2")
+        if pts == 3:
+            escalators.append("news2_red_flag_spo2")
+    if r.systolic_bp is not None:
+        pts = score_systolic_bp(r.systolic_bp)
+        comp_pts["systolic_bp"] = pts
+        params_used.append("systolic_bp")
+        if pts == 3:
+            escalators.append("news2_red_flag_systolic_bp")
+    if r.heart_rate is not None:
+        pts = score_heart_rate(r.heart_rate)
+        comp_pts["heart_rate"] = pts
+        params_used.append("heart_rate")
+        if pts == 3:
+            escalators.append("news2_red_flag_heart_rate")
+    if r.temperature_c is not None:
+        pts = score_temperature(r.temperature_c)
+        comp_pts["temperature_c"] = pts
+        params_used.append("temperature_c")
+        if pts == 3:
+            escalators.append("news2_red_flag_temperature")
+    news2_sub = sum(comp_pts.values())
+    red_flag = any(p >= 3 for p in comp_pts.values())
+    max_pos = len(params_used) * 3
+    htn_pts, htn_urg, _ = score_hypertension(r.systolic_bp, r.diastolic_bp)
+    if htn_urg:
+        escalators.append("hypertensive_urgency")
+    sym_pts, sym_esc = score_symptoms(r.symptom_flags)
+    for s in sym_esc:
+        escalators.append(f"symptom_{s}")
+    adh_pts, _ = score_adherence(r.adherence_rate_7d)
+    care_sub = htn_pts + sym_pts + adh_pts
+    care_esc = [e for e in escalators if not e.startswith("news2_red_flag_")]
+    tier_str = classify_tier(news2_sub, max_pos, red_flag, care_esc, care_sub)
+    sc = float(news2_sub) + (3.0 if red_flag else 0.0) + (4.0 if "chest_pain" in r.symptom_flags else 0.0)
+    return tier_str, news2_sub, care_sub, red_flag, sc
+
+
 def _safe_layer1_eval(r: Any) -> Tuple[int, float]:
     """Evaluate Layer 1 tier rank and score, guarding partial-vital explanation TypeError.
 
@@ -386,54 +439,7 @@ def _safe_layer1_eval(r: Any) -> Tuple[int, float]:
             sc += 4.0
         return TIER_RANK[res_l1.layer1_tier], sc
     except TypeError:
-        comp_pts: Dict[str, int] = {}
-        params_used: List[str] = []
-        escalators: List[str] = []
-        if r.respiration_rate is not None:
-            pts = score_respiration_rate(r.respiration_rate)
-            if pts is not None:
-                comp_pts["respiration_rate"] = pts
-                params_used.append("respiration_rate")
-                if pts == 3:
-                    escalators.append("news2_red_flag_respiration_rate")
-        if r.spo2 is not None:
-            pts = score_spo2_scale2(r.spo2, bool(r.on_supplemental_oxygen)) if r.spo2_scale == 2 else score_spo2_scale1(r.spo2)
-            comp_pts["spo2"] = pts
-            params_used.append("spo2")
-            if pts == 3:
-                escalators.append("news2_red_flag_spo2")
-        if r.systolic_bp is not None:
-            pts = score_systolic_bp(r.systolic_bp)
-            comp_pts["systolic_bp"] = pts
-            params_used.append("systolic_bp")
-            if pts == 3:
-                escalators.append("news2_red_flag_systolic_bp")
-        if r.heart_rate is not None:
-            pts = score_heart_rate(r.heart_rate)
-            comp_pts["heart_rate"] = pts
-            params_used.append("heart_rate")
-            if pts == 3:
-                escalators.append("news2_red_flag_heart_rate")
-        if r.temperature_c is not None:
-            pts = score_temperature(r.temperature_c)
-            comp_pts["temperature_c"] = pts
-            params_used.append("temperature_c")
-            if pts == 3:
-                escalators.append("news2_red_flag_temperature")
-        news2_sub = sum(comp_pts.values())
-        red_flag = any(p >= 3 for p in comp_pts.values())
-        max_pos = len(params_used) * 3
-        htn_pts, htn_urg, _ = score_hypertension(r.systolic_bp, r.diastolic_bp)
-        if htn_urg:
-            escalators.append("hypertensive_urgency")
-        sym_pts, sym_esc = score_symptoms(r.symptom_flags)
-        for s in sym_esc:
-            escalators.append(f"symptom_{s}")
-        adh_pts, _ = score_adherence(r.adherence_rate_7d)
-        care_sub = htn_pts + sym_pts + adh_pts
-        care_esc = [e for e in escalators if not e.startswith("news2_red_flag_")]
-        tier_str = classify_tier(news2_sub, max_pos, red_flag, care_esc, care_sub)
-        sc = float(news2_sub) + (3.0 if red_flag else 0.0) + (4.0 if "chest_pain" in r.symptom_flags else 0.0)
+        tier_str, _, _, _, sc = _safe_layer1_fallback_components(r)
         return TIER_RANK[tier_str], sc
 
 

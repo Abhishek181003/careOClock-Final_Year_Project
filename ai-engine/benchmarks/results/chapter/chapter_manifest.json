@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "git_commit": "57dd73c93e975776decdfd55fb52951f9424351d",
+  "results_locked_tag": "results-locked",
+  "results_locked_tag_hash": "3eee27fb2bb81b2778e48660d95f370b946cfe47",
   "freeze_json_path": "FREEZE.json",
   "freeze_json_sha256": "7263d46f911935e3c44d65c23cf7d03f9d50316763e9c86cb78ae57beda57d14",
   "frozen_code_sha256": "e8c72da22d5d0a72541853bc48de5779a6c3648d4648ec2f42b9d5bad6938ce7",

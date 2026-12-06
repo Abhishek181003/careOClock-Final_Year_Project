@@ -238,3 +238,120 @@ def test_api_layer1_authorized_success():
     data = response.json()
     assert data["layer1_tier"] in ["Low", "Moderate"]
     assert data["news2_subtotal"] == 0
+
+
+def test_hypertensive_urgency_missing_systolic_bp():
+    """Exact crash case: systolic_bp=None with diastolic_bp>=120 must not raise TypeError."""
+    from app.scoring.home_news import generate_plain_language_reason
+
+    reading = VitalsReading(
+        patientId="pat-partial-bp",
+        systolicBp=None,
+        diastolicBp=125.0,
+        heartRate=74.0,
+        spo2=97.0,
+        temperatureC=36.6,
+        respirationRate=16.0,
+    )
+    res = compute_home_news(reading)
+    assert "hypertensive_urgency" in res.escalators_triggered
+    assert res.layer1_tier in ("High", "Critical")
+    assert "Diastolic 125 mmHg" in res.plain_language_reason
+    assert "None" not in res.plain_language_reason
+
+    for sym, expected_phrase in [("chest_pain", "chest pain"), ("confusion", "confusion")]:
+        r_sym = VitalsReading(
+            patientId="pat-partial-bp",
+            systolicBp=None,
+            diastolicBp=122.0,
+            heartRate=74.0,
+            spo2=97.0,
+            temperatureC=36.6,
+            symptomFlags=[sym],
+        )
+        res_sym = compute_home_news(r_sym)
+        assert "hypertensive_urgency" in res_sym.escalators_triggered
+        assert "Diastolic 122 mmHg" in res_sym.plain_language_reason
+        assert expected_phrase in res_sym.plain_language_reason
+
+    # Defensive check: direct call with missing red-flag vitals omits missing numbers cleanly
+    all_rf = {k: 3 for k in ("temperature_c", "respiration_rate", "heart_rate", "spo2", "systolic_bp")}
+    msg_multi = generate_plain_language_reason(
+        "Critical", all_rf, {"hypertension": 0, "symptoms": 0, "adherence": 0}, [], reading
+    )
+    assert "None" not in msg_multi and msg_multi.startswith("Critical Risk:")
+    single_rf_reading = VitalsReading(patientId="pat-only-dbp", diastolicBp=80.0)
+    for k in ("temperature_c", "respiration_rate", "heart_rate", "spo2", "systolic_bp"):
+        msg_s = generate_plain_language_reason(
+            "High", {k: 3}, {"hypertension": 0, "symptoms": 0, "adherence": 0}, [], single_rf_reading
+        )
+        assert "None" not in msg_s and msg_s.startswith("High Risk:")
+
+
+def test_safe_layer1_eval_equivalence_complete_and_partial():
+    """Verify _safe_layer1_fallback_components matches compute_home_news 100% on 10k complete + 10k partial readings."""
+    import numpy as np
+    from app.scoring.constants import CLINICAL_SYMPTOMS
+    from benchmarks.fast_eval import TIER_RANK
+    from benchmarks.final_run import _safe_layer1_eval, _safe_layer1_fallback_components
+
+    rng = np.random.default_rng(999)
+    sym_keys = list(CLINICAL_SYMPTOMS.keys())
+
+    def _random_reading(partial: bool, force_crash_case: bool = False) -> VitalsReading:
+        if force_crash_case:
+            sbp = None
+            dbp = float(round(rng.uniform(120.0, 155.0), 1))
+        else:
+            drop_sbp = partial and rng.random() < 0.35
+            drop_dbp = partial and rng.random() < 0.35
+            dbp = None if drop_dbp else float(round(rng.uniform(40.0, 145.0), 1))
+            if drop_sbp:
+                sbp = None
+            else:
+                lo = 60.0 if dbp is None else max(60.0, dbp + 12.0)
+                sbp = float(round(rng.uniform(lo, 240.0), 1))
+
+        hr = None if (partial and rng.random() < 0.35) else float(round(rng.uniform(35.0, 160.0), 1))
+        spo2 = None if (partial and rng.random() < 0.35) else float(round(rng.uniform(75.0, 100.0), 1))
+        temp = None if (partial and rng.random() < 0.35) else float(round(rng.uniform(33.0, 41.0), 1))
+        rr = None if (rng.random() < (0.45 if partial else 0.15)) else float(round(rng.uniform(6.0, 35.0), 1))
+
+        if all(v is None for v in (sbp, dbp, hr, spo2, temp, rr)):
+            dbp = float(round(rng.uniform(120.0, 140.0), 1))
+
+        spo2_scale = int(rng.choice([1, 2], p=[0.85, 0.15]))
+        on_o2 = bool(rng.integers(0, 2)) if spo2_scale == 2 else None
+        role = "doctor" if spo2_scale == 2 else "patient"
+        n_sym = int(rng.integers(0, 3))
+        syms = list(rng.choice(sym_keys, size=n_sym, replace=False)) if n_sym > 0 else []
+        adh = None if rng.random() < 0.3 else float(round(rng.uniform(0.0, 1.0), 2))
+        return VitalsReading(
+            patientId="pat-equiv",
+            systolicBp=sbp,
+            diastolicBp=dbp,
+            heartRate=hr,
+            spo2=spo2,
+            temperatureC=temp,
+            respirationRate=rr,
+            spo2Scale=spo2_scale,
+            onSupplementalOxygen=on_o2,
+            requestingRole=role,
+            symptomFlags=syms,
+            adherenceRate7d=adh,
+        )
+
+    for label, n_cases, is_partial in [("complete", 10_000, False), ("partial", 10_000, True)]:
+        matched = 0
+        for idx in range(n_cases):
+            r = _random_reading(is_partial, force_crash_case=(is_partial and idx < 250))
+            res = compute_home_news(r)
+            tier_fb, news2_fb, care_fb, rf_fb, sc_fb = _safe_layer1_fallback_components(r)
+            tier_rk, sc_eval = _safe_layer1_eval(r)
+            assert tier_fb == res.layer1_tier, f"{label}[{idx}] tier mismatch"
+            assert news2_fb == res.news2_subtotal, f"{label}[{idx}] news2 mismatch"
+            assert care_fb == res.care_additions_subtotal, f"{label}[{idx}] care mismatch"
+            assert rf_fb == res.red_flag_triggered, f"{label}[{idx}] red_flag mismatch"
+            assert tier_rk == TIER_RANK[res.layer1_tier] and abs(sc_eval - sc_fb) < 1e-12
+            matched += 1
+        assert matched == n_cases

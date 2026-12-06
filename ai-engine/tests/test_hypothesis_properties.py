@@ -141,3 +141,112 @@ def test_hypothesis_compute_home_news_invariants(reading: VitalsReading):
     if "chest_pain" in reading.symptom_flags:
         assert result.layer1_tier in ("High", "Critical")
         assert "symptom_chest_pain" in result.escalators_triggered
+
+
+@st.composite
+def partial_vitals_reading_strategy(draw):
+    """Generate any valid VitalsReading with at least one vital present (all vitals independently optional)."""
+    diastolic = draw(
+        st.one_of(
+            st.none(),
+            st.floats(
+                min_value=PHYSIOLOGICAL_LIMITS["diastolic_bp"]["min"],
+                max_value=PHYSIOLOGICAL_LIMITS["diastolic_bp"]["max"] - 11.0,
+                allow_nan=False,
+                allow_infinity=False,
+            ),
+        )
+    )
+    if diastolic is not None:
+        diastolic = round(diastolic, 1)
+    include_sbp = draw(st.booleans())
+    if include_sbp:
+        min_sbp = (
+            max(PHYSIOLOGICAL_LIMITS["systolic_bp"]["min"], diastolic + 10.1)
+            if diastolic is not None
+            else PHYSIOLOGICAL_LIMITS["systolic_bp"]["min"]
+        )
+        systolic = round(
+            draw(
+                st.floats(
+                    min_value=min_sbp,
+                    max_value=PHYSIOLOGICAL_LIMITS["systolic_bp"]["max"],
+                    allow_nan=False,
+                    allow_infinity=False,
+                )
+            ),
+            1,
+        )
+    else:
+        systolic = None
+
+    def _opt_vital(key: str):
+        v = draw(
+            st.one_of(
+                st.none(),
+                st.floats(
+                    min_value=PHYSIOLOGICAL_LIMITS[key]["min"],
+                    max_value=PHYSIOLOGICAL_LIMITS[key]["max"],
+                    allow_nan=False,
+                    allow_infinity=False,
+                ),
+            )
+        )
+        return round(v, 1) if v is not None else None
+
+    hr = _opt_vital("heart_rate")
+    spo2 = _opt_vital("spo2")
+    temp = _opt_vital("temperature_c")
+    rr = _opt_vital("respiration_rate")
+
+    # Guarantee at least one vital is present
+    if all(v is None for v in (systolic, diastolic, hr, spo2, temp, rr)):
+        diastolic = round(
+            draw(
+                st.floats(
+                    min_value=PHYSIOLOGICAL_LIMITS["diastolic_bp"]["min"],
+                    max_value=PHYSIOLOGICAL_LIMITS["diastolic_bp"]["max"],
+                    allow_nan=False,
+                    allow_infinity=False,
+                )
+            ),
+            1,
+        )
+
+    spo2_scale = draw(st.sampled_from([1, 2]))
+    on_oxygen = draw(st.booleans()) if spo2_scale == 2 else None
+    role = "doctor" if spo2_scale == 2 else draw(st.sampled_from(["patient", "doctor", "caregiver"]))
+    symptoms = draw(
+        st.lists(
+            st.sampled_from(list(CLINICAL_SYMPTOMS.keys())),
+            unique=True,
+            max_size=4,
+        )
+    )
+    adherence = draw(st.one_of(st.none(), st.floats(min_value=0.0, max_value=1.0, allow_nan=False)))
+
+    return VitalsReading(
+        patientId="PAT_HYP_PARTIAL",
+        systolicBp=systolic,
+        diastolicBp=diastolic,
+        heartRate=hr,
+        spo2=spo2,
+        temperatureC=temp,
+        respirationRate=rr,
+        spo2Scale=spo2_scale,
+        onSupplementalOxygen=on_oxygen,
+        requestingRole=role,
+        symptomFlags=symptoms,
+        adherenceRate7d=round(adherence, 2) if adherence is not None else None,
+    )
+
+
+@settings(max_examples=300, deadline=None)
+@given(reading=partial_vitals_reading_strategy())
+def test_hypothesis_partial_vitals_never_raises(reading: VitalsReading):
+    """For any valid VitalsReading with >=1 vital present (including partial BP), compute_home_news never raises."""
+    result = compute_home_news(reading)
+    assert result is not None
+    assert result.layer1_tier in ("Low", "Moderate", "High", "Critical")
+    assert isinstance(result.plain_language_reason, str)
+    assert "None" not in result.plain_language_reason
