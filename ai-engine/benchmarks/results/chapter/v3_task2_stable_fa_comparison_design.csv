@@ -1,0 +1,11 @@
+Estimator,Threshold,Stable_FA_wk_mean,Stable_FA_wk_sd,Stable_Spec
+Sample SD (v2),Moderate+,2.345,0.1506,0.665
+Sample SD (v2),High+,0.5006,0.0822,0.9285
+MAD * 1.4826,Moderate+,3.5268,0.2146,0.4962
+MAD * 1.4826,High+,1.4916,0.1607,0.7869
+MAD floor (0.5*SD),Moderate+,3.4962,0.2061,0.5005
+MAD floor (0.5*SD),High+,1.4398,0.1546,0.7943
+Trimmed10 (exact corr),Moderate+,1.5023,0.1371,0.7854
+Trimmed10 (exact corr),High+,0.2604,0.0615,0.9628
+Winsorized10 (exact corr),Moderate+,2.0575,0.1559,0.7061
+Winsorized10 (exact corr),High+,0.4341,0.0768,0.938

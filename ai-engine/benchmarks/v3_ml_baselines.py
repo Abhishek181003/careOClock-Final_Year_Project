@@ -11,8 +11,18 @@ Design protocol:
 - Evaluates standard 1-day feature matrix (matching app/scoring/personalized_anomaly.py) AND
   window-feature matrix appending the 14-day EWMA-smoothed standardized vitals.
 - Selects best IF, LOF, IF_Window, LOF_Window on tune half by max sensitivity subject to
-  FA/wk <= Layer 2 v3's High+ FA/wk (v3 = v2). Confirms on validate half.
+  FA/wk <= Layer 2 v2's High+ FA/wk. Confirms on validate half.
 - Computes matched-burden sensitivity at 0.5 and 1.0 FA/patient-week across all arms.
+
+Note on contamination-dependent continuous score ranking (Task 4):
+For each offset config c, the continuous score stored in `scores_map` is
+  `-(test_score - offset_c) = -(score_samples(x_today) - percentile(train_scores, 100 * c))`
+Because `offset_c` is recomputed as a per-(patient, day) training-window quantile that varies
+across baseline days and contamination values c (e.g., c=0.02 vs c=0.05 vs c=0.10), adding/subtracting
+`offset_c` applies a day-varying shift across `(seed, persona, day)` triples. Consequently, "default"
+(c=0.05) and "tuned" (c=0.02) offset configurations rank patient-days differently when pooled
+globally for AUROC, AUPRC, or matched-burden thresholding. Supporting `rank_only=True` removes
+`offset_c` completely and ranks solely by raw `-score_samples(x_today)`.
 """
 
 from __future__ import annotations
@@ -240,12 +250,18 @@ def _eval_ml_chunk_worker(
 
                     for c in c_list:
                         cname = c["name"]
-                        offset_c = float(np.percentile(train_sc, 100.0 * c["contamination"]))
-                        df_val = test_sc - offset_c
-                        scores_map[cname][pi, t] = -df_val
-                        alerts_map[cname][pi, t] = int(df_val < 0.0)
+                        if c.get("rank_only", False):
+                            # Rank-only: raw -score_samples(x_today) with zero per-(patient,day) offset_c shift
+                            scores_map[cname][pi, t] = -test_sc
+                            alerts_map[cname][pi, t] = 0
+                        else:
+                            # Offset score: -(test_sc - offset_c), where offset_c depends on both day window and contamination c
+                            offset_c = float(np.percentile(train_sc, 100.0 * c["contamination"]))
+                            df_val = test_sc - offset_c
+                            scores_map[cname][pi, t] = -df_val
+                            alerts_map[cname][pi, t] = int(df_val < 0.0)
 
-            # LOF: fit once per (win_flag, n_neighbors) and evaluate all contaminations
+            # LOF: fit once per (win_flag, n_neighbors) and evaluate all contaminations / rank-only
             for (win_flag, param_k), grp in lof_groups.items():
                 X_tr, x_te = (Xw_s, xw_t) if win_flag else (Xr_s, xr_t)
                 k_nb = min(param_k, max(1, n_samples - 1))
@@ -258,10 +274,14 @@ def _eval_ml_chunk_worker(
                 test_sc = float(base_lof.score_samples(x_te)[0])
                 for c in grp:
                     cname = c["name"]
-                    offset_c = float(np.percentile(train_sc, 100.0 * c["contamination"]))
-                    df_val = test_sc - offset_c
-                    scores_map[cname][pi, t] = -df_val
-                    alerts_map[cname][pi, t] = int(df_val < 0.0)
+                    if c.get("rank_only", False):
+                        scores_map[cname][pi, t] = -test_sc
+                        alerts_map[cname][pi, t] = 0
+                    else:
+                        offset_c = float(np.percentile(train_sc, 100.0 * c["contamination"]))
+                        df_val = test_sc - offset_c
+                        scores_map[cname][pi, t] = -df_val
+                        alerts_map[cname][pi, t] = int(df_val < 0.0)
 
     return {
         "seed_idx": seed_idx,

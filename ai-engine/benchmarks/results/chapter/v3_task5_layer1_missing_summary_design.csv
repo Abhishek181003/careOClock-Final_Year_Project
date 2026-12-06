@@ -1,0 +1,4 @@
+Condition,Days,High_Prop_FA_wk,High_Fixed15_FA_wk,Mod_Prop_FA_wk,RedFlag_Rate_wk,HTN_Urgency_wk
+"Clean (p=0, k=0)",22440,0.0075,0.0075,1.3214,0.0066,0.0
+Per-vital missing (p=0.3),22420,0.1973,0.0056,0.9454,0.0047,0.0
+Device noise (k=2),22440,0.1369,0.1369,2.6468,0.0986,0.0

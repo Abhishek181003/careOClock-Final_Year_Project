@@ -1,0 +1,7 @@
+Tracked_Vitals_Present,Layer1_High_Threshold_Rule,Days,Share_pct,High_Prop_FA_wk,High_Fixed15_FA_wk,High_Prop_pct
+1,high>=2 or >=2,245,1.09,0.2,0.0,2.857
+2,high>=2 or >=2,1334,5.95,0.2309,0.0,3.298
+3,high>=2 or >=2,4129,18.42,0.3492,0.0017,4.989
+4,high>=2 or >=3,7308,32.6,0.3094,0.0038,4.42
+5,high>=3 or >=4,6803,30.34,0.0504,0.0103,0.72
+6,high>=4,2601,11.6,0.0081,0.0081,0.115

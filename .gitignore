@@ -77,3 +77,17 @@ ai-engine/benchmarks/results/*_run*.csv
 
 storage/
 
+
+.env
+*.env
+!.env.example
+node_modules/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.venv/
+venv/
+*.log
+server/storage/
+ai-engine/benchmarks/cache/
+*.npz
