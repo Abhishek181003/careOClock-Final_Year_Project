@@ -1,0 +1,41 @@
+{
+  "selected_configs": {
+    "IF_Std": {
+      "name": "IF_std_c0.02_n100",
+      "algo": "IF",
+      "window": false,
+      "contamination": 0.02,
+      "n_estimators": 100
+    },
+    "IF_Win": {
+      "name": "IF_win_c0.02_n100",
+      "algo": "IF",
+      "window": true,
+      "contamination": 0.02,
+      "n_estimators": 100
+    },
+    "LOF_Std": {
+      "name": "LOF_std_c0.02_k10",
+      "algo": "LOF",
+      "window": false,
+      "contamination": 0.02,
+      "n_neighbors": 10
+    },
+    "LOF_Win": {
+      "name": "LOF_win_c0.02_k10",
+      "algo": "LOF",
+      "window": true,
+      "contamination": 0.02,
+      "n_neighbors": 10
+    }
+  },
+  "v3_tune_fa_cap": 0.5429,
+  "parallel_benchmark": {
+    "cores": 16,
+    "workers": 14,
+    "speedup_952steps_serial_sec": 163.318,
+    "speedup_952steps_par_sec": 29.877,
+    "measured_speedup": 5.466,
+    "full_30seeds_24cfg_sec": 1334.28
+  }
+}

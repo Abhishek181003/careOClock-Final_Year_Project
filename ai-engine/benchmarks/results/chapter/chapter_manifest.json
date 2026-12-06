@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0",
+  "git_commit": "57dd73c93e975776decdfd55fb52951f9424351d",
+  "freeze_json_path": "FREEZE.json",
+  "freeze_json_sha256": "7263d46f911935e3c44d65c23cf7d03f9d50316763e9c86cb78ae57beda57d14",
+  "frozen_code_sha256": "e8c72da22d5d0a72541853bc48de5779a6c3648d4648ec2f42b9d5bad6938ce7",
+  "v3_decision": {
+    "passed_rule3_count": 0,
+    "v3_equals_v2": true,
+    "layer2_version_default": "v2",
+    "distinct_fuzzy_comparator": "A6_Fuzzy_Sugeno_Tuned"
+  },
+  "seeds": {
+    "read_only_published_v2": "301-330",
+    "read_only_published_v1": "101-130",
+    "design_tune": "201-215",
+    "design_validate": "216-230",
+    "final_heldout": "401-430",
+    "unit_test_throwaway": 999
+  },
+  "personas": {
+    "cohort_a_existing": "1-24",
+    "cohort_b_heldout": "25-32",
+    "cohort_c_combined": "1-32"
+  },
+  "selected_ml_hyperparameters": {
+    "selected_configs": {
+      "IF_Std": {
+        "name": "IF_std_c0.02_n100",
+        "algo": "IF",
+        "window": false,
+        "contamination": 0.02,
+        "n_estimators": 100
+      },
+      "IF_Win": {
+        "name": "IF_win_c0.02_n100",
+        "algo": "IF",
+        "window": true,
+        "contamination": 0.02,
+        "n_estimators": 100
+      },
+      "LOF_Std": {
+        "name": "LOF_std_c0.02_k10",
+        "algo": "LOF",
+        "window": false,
+        "contamination": 0.02,
+        "n_neighbors": 10
+      },
+      "LOF_Win": {
+        "name": "LOF_win_c0.02_k10",
+        "algo": "LOF",
+        "window": true,
+        "contamination": 0.02,
+        "n_neighbors": 10
+      }
+    },
+    "v3_tune_fa_cap": 0.5429,
+    "parallel_benchmark": {
+      "cores": 16,
+      "workers": 14,
+      "speedup_952steps_serial_sec": 163.318,
+      "speedup_952steps_par_sec": 29.877,
+      "measured_speedup": 5.466,
+      "full_30seeds_24cfg_sec": 1334.28
+    }
+  },
+  "design_metadata": {
+    "v3_equals_v2": true,
+    "components_accepted": [],
+    "target_fa_budgets": {
+      "Moderate": 1.5,
+      "High": 0.35,
+      "Critical": 0.05
+    },
+    "a1_calibrated_thresholds": {
+      "mod_thr": 2.05,
+      "high_thr": 2.75,
+      "crit_thr": 3.45
+    },
+    "sidak_analysis": {
+      "sidak_targets": {
+        "Moderate (1.5/wk)": {
+          "alpha_fw_daily": 0.21429,
+          "p_per_vital": 0.0394,
+          "z_sidak": 2.06
+        },
+        "High (0.35/wk)": {
+          "alpha_fw_daily": 0.05,
+          "p_per_vital": 0.00851,
+          "z_sidak": 2.631
+        },
+        "Critical (0.05/wk)": {
+          "alpha_fw_daily": 0.00714,
+          "p_per_vital": 0.00119,
+          "z_sidak": 3.24
+        },
+        "3-sigma FW (0.0189/wk)": {
+          "alpha_fw_daily": 0.0027,
+          "p_per_vital": 0.00045,
+          "z_sidak": 3.509
+        }
+      },
+      "v2_iid_implied": {
+        "Moderate (1.8)": {
+          "p_per_vital": 0.07186,
+          "alpha_fw_daily": 0.36074,
+          "expected_iid_fa_wk": 2.525
+        },
+        "High (2.5)": {
+          "p_per_vital": 0.01242,
+          "alpha_fw_daily": 0.07224,
+          "expected_iid_fa_wk": 0.506
+        },
+        "Critical (3.5)": {
+          "p_per_vital": 0.00047,
+          "alpha_fw_daily": 0.00279,
+          "expected_iid_fa_wk": 0.02
+        }
+      }
+    },
+    "a5_cusum_calibrated_v2_match": [
+      2.5,
+      4.1,
+      6.4
+    ],
+    "a5_cusum_calibrated_budget": [
+      2.9,
+      4.7,
+      6.4
+    ],
+    "a6_fuzzy_tuned_params": {
+      "t_low": [
+        0.0,
+        0.0,
+        1.6593479628963805,
+        1.8049673930164583
+      ],
+      "t_med": [
+        1.6593479628963805,
+        1.8049673930164583,
+        2.7355828672368543
+      ],
+      "t_high": [
+        2.0313758326142377,
+        2.9749459347352016,
+        5.0,
+        5.0
+      ],
+      "z_low": [
+        0.0,
+        0.0,
+        1.2,
+        1.8
+      ],
+      "z_med": [
+        1.2,
+        1.8,
+        2.5
+      ],
+      "z_high": [
+        2.0,
+        2.6,
+        5.0,
+        5.0
+      ],
+      "v_low": [
+        0.0,
+        0.0,
+        0.5,
+        1.5
+      ],
+      "v_med": [
+        0.5,
+        1.5,
+        2.5
+      ],
+      "v_high": [
+        1.5,
+        2.5,
+        6.0,
+        6.0
+      ],
+      "p_low": [
+        0.0,
+        0.0,
+        0.5,
+        1.5
+      ],
+      "p_med": [
+        0.5,
+        1.5,
+        3.0
+      ],
+      "p_high": [
+        2.0,
+        3.5,
+        14.0,
+        14.0
+      ],
+      "w_low": 0.1,
+      "w_mod": 0.3924792794972033,
+      "w_high": 0.8326747126149521,
+      "w_crit": 0.96,
+      "cut_mod": 0.5337109148485804,
+      "cut_high": 0.7742267135657137,
+      "cut_crit": 0.859601268636548
+    },
+    "a6_fuzzy_n_tuned_params": 10
+  },
+  "timing_sec": {
+    "phase_6_final_fast_plus_stress_sec": 49.77,
+    "phase_6_ml_32personas_30seeds_sec": 1406.31
+  },
+  "rule2_refreeze_disclosure": "During the first Phase 6 execution on final seeds 401-430, Cohorts A/B/C and all 32x30 ML fits completed cleanly (1406.31 s, W=14), before p_vital_missing=0.1 encountered an unhandled TypeError in unmodified app/scoring/home_news.py:271 (int(vitals.systolic_bp) when systolic_bp=None and diastolic_bp>=120). Per Integrity Rule 2 & v3=v2 freeze policy, app/ was kept untouched, _safe_layer1_eval was added strictly in benchmarks/final_run.py, FREEZE.json was regenerated (code_sha256=e8c72da22d5d0a72541853bc48de5779a6c3648d4648ec2f42b9d5bad6938ce7), and final_run.py was re-executed cleanly in 49.77 s reusing the deterministic final-seed cohort/ML caches.",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "pip_freeze": [
+      "annotated-doc==0.0.5",
+      "annotated-types==0.8.0",
+      "anyio==4.14.2",
+      "black==26.5.1",
+      "boolean.py==5.0",
+      "CacheControl==0.14.4",
+      "certifi==2026.7.22",
+      "charset-normalizer==3.5.1",
+      "click==8.5.0",
+      "cloudpickle==3.1.2",
+      "colorama==0.4.6",
+      "contourpy==1.4.0",
+      "coverage==7.16.1",
+      "cycler==0.12.1",
+      "cyclonedx-python-lib==11.12.0",
+      "defusedxml==0.7.1",
+      "fastapi==0.141.1",
+      "filelock==3.32.5",
+      "flake8==7.3.0",
+      "fonttools==4.69.1",
+      "freezegun==1.5.5",
+      "graphifyy==0.9.49",
+      "h11==0.16.0",
+      "httpcore==1.0.9",
+      "httptools==0.8.0",
+      "httpx==0.28.1",
+      "hypothesis==6.168.0",
+      "idna==3.19",
+      "iniconfig==2.3.0",
+      "joblib==1.6.0",
+      "keyboard==0.13.5",
+      "kiwisolver==1.5.1",
+      "license-expression==30.4.4",
+      "lxml==6.1.3",
+      "markdown-it-py==4.2.0",
+      "matplotlib==3.11.2",
+      "mccabe==0.7.0",
+      "mdurl==0.1.2",
+      "MouseInfo==0.1.3",
+      "msgpack==1.2.2",
+      "mypy_extensions==1.1.0",
+      "narwhals==2.25.0",
+      "networkx==3.6.1",
+      "numpy==2.5.2",
+      "packageurl-python==0.17.6",
+      "packaging==26.3",
+      "pandas==3.0.5",
+      "pathspec==1.1.1",
+      "pillow==12.3.0",
+      "pip-api==0.0.34",
+      "pip-requirements-parser==32.0.1",
+      "pip_audit==2.10.1",
+      "platformdirs==4.11.7",
+      "pluggy==1.6.0",
+      "py-serializable==2.1.0",
+      "PyAutoGUI==0.9.54",
+      "pycodestyle==2.14.0",
+      "pydantic==2.13.5",
+      "pydantic-settings==2.15.0",
+      "pydantic_core==2.46.5",
+      "pyflakes==3.4.0",
+      "PyGetWindow==0.0.9",
+      "Pygments==2.21.0",
+      "PyMsgBox==2.0.1",
+      "pyparsing==3.3.2",
+      "pyperclip==1.11.0",
+      "PyRect==0.2.0",
+      "PyScreeze==1.0.1",
+      "pytest==9.1.1",
+      "pytest-cov==7.1.0",
+      "python-dateutil==2.9.0.post0",
+      "python-dotenv==1.2.3",
+      "python-pptx==1.0.2",
+      "pytokens==0.4.1",
+      "pytweening==1.2.0",
+      "PyYAML==6.0.3",
+      "RapidFuzz==3.14.5",
+      "requests==2.34.2",
+      "rich==15.0.0",
+      "scikit-learn==1.9.0",
+      "scipy==1.18.1",
+      "six==1.17.0",
+      "sortedcontainers==2.4.0",
+      "starlette==1.6.0",
+      "threadpoolctl==3.6.0",
+      "tomli==2.4.1",
+      "tomli_w==1.2.0",
+      "tree-sitter==0.25.2",
+      "tree-sitter-bash==0.25.1",
+      "tree-sitter-c==0.24.2",
+      "tree-sitter-c-sharp==0.23.5",
+      "tree-sitter-cpp==0.23.4",
+      "tree-sitter-elixir==0.3.5",
+      "tree-sitter-fortran==0.6.0",
+      "tree-sitter-go==0.25.0",
+      "tree-sitter-groovy==0.1.2",
+      "tree-sitter-java==0.23.5",
+      "tree-sitter-javascript==0.25.0",
+      "tree-sitter-json==0.24.8",
+      "tree-sitter-julia==0.23.1",
+      "tree-sitter-kotlin==1.1.0",
+      "tree-sitter-lua==0.5.0",
+      "tree-sitter-objc==3.0.2",
+      "tree-sitter-php==0.24.1",
+      "tree-sitter-powershell==0.26.4",
+      "tree-sitter-python==0.25.0",
+      "tree-sitter-ruby==0.23.1",
+      "tree-sitter-rust==0.24.2",
+      "tree-sitter-scala==0.26.2",
+      "tree-sitter-swift==0.7.3",
+      "tree-sitter-typescript==0.23.2",
+      "tree-sitter-verilog==1.0.3",
+      "tree-sitter-zig==1.1.2",
+      "typing-inspection==0.4.4",
+      "typing_extensions==4.16.0",
+      "tzdata==2026.3",
+      "urllib3==2.7.0",
+      "uvicorn==0.52.4",
+      "watchfiles==1.2.0",
+      "websockets==17.1",
+      "xlsxwriter==3.2.9"
+    ]
+  },
+  "figures": {
+    "fig1_sens_vs_fa": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig1_sens_vs_fa.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig1_sens_vs_fa.pdf"
+    },
+    "fig2_calibration_curve": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig2_calibration_curve.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig2_calibration_curve.pdf"
+    },
+    "fig3_drift_rate": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig3_drift_rate.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig3_drift_rate.pdf"
+    },
+    "fig4_missing_degradation": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig4_missing_degradation.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig4_missing_degradation.pdf"
+    },
+    "fig5_noise_degradation": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig5_noise_degradation.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig5_noise_degradation.pdf"
+    },
+    "fig6_cold_start_maturity": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig6_cold_start_maturity.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig6_cold_start_maturity.pdf"
+    },
+    "fig7_persona_category_heatmap": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig7_persona_category_heatmap.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig7_persona_category_heatmap.pdf"
+    },
+    "fig8_lead_time_drift_personas": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig8_lead_time_drift_personas.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig8_lead_time_drift_personas.pdf"
+    },
+    "fig9_param_sensitivity_heatmaps": {
+      "png": "benchmarks\\results\\chapter\\figures\\fig9_param_sensitivity_heatmaps.png",
+      "pdf": "benchmarks\\results\\chapter\\figures\\fig9_param_sensitivity_heatmaps.pdf"
+    }
+  }
+}

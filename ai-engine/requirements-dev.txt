@@ -1,0 +1,40 @@
+# CareOClock AI Engine — Development, Testing & Benchmarking Dependencies
+# Pinned from pip freeze (Python 3.14.4). Runtime requirements.txt remains minimal (no pandas).
+
+# Core runtime (pinned from pip freeze)
+fastapi==0.141.1
+uvicorn==0.52.4
+starlette==1.6.0
+httptools==0.8.0
+watchfiles==1.2.0
+websockets==17.1
+pydantic==2.13.5
+pydantic-settings==2.15.0
+pydantic_core==2.46.5
+scikit-learn==1.9.0
+numpy==2.5.2
+joblib==1.6.0
+threadpoolctl==3.6.0
+httpx==0.28.1
+python-dotenv==1.2.3
+
+# Testing & code quality
+pytest==9.1.1
+pytest-cov==7.1.0
+coverage==7.16.1
+hypothesis==6.168.0
+freezegun==1.5.5
+black==26.5.1
+flake8==7.3.0
+
+# Benchmarking & scientific figures
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+python-dateutil==2.9.0.post0
+tzdata==2026.3

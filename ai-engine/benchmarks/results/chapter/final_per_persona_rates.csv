@@ -1,0 +1,833 @@
+persona_id,persona_name,category,Threshold,Arm,sens,fa_wk
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Layer 1,,0.0309
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Layer 1,,0.0
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Layer 2 v1,,2.9853
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Layer 2 v1,,0.8956
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Layer 2 v2,,2.402
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Layer 2 v2,,0.4735
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.3966
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Fuzzy_Tuned,,0.4049
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Hybrid v1,,2.9853
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Hybrid v1,,0.8956
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Hybrid v2,,2.4191
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Hybrid v2,,0.4735
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,Hybrid Fuzzy,,1.4137
+1,Healthy Normotensive Elderly,Stable Inlier,High+,Hybrid Fuzzy,,0.4049
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,IF_Default,,0.6382
+1,Healthy Normotensive Elderly,Stable Inlier,High+,IF_Default,,0.6382
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,IF_Tuned,,0.374
+1,Healthy Normotensive Elderly,Stable Inlier,High+,IF_Tuned,,0.374
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,IF_Window,,0.4941
+1,Healthy Normotensive Elderly,Stable Inlier,High+,IF_Window,,0.4941
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,LOF_Default,,0.8647
+1,Healthy Normotensive Elderly,Stable Inlier,High+,LOF_Default,,0.8647
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,LOF_Tuned,,0.5662
+1,Healthy Normotensive Elderly,Stable Inlier,High+,LOF_Tuned,,0.5662
+1,Healthy Normotensive Elderly,Stable Inlier,Moderate+,LOF_Window,,0.8922
+1,Healthy Normotensive Elderly,Stable Inlier,High+,LOF_Window,,0.8922
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Layer 1,,5.6137
+2,Stable Chronic COPD,Stable Inlier,High+,Layer 1,,0.0343
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Layer 2 v1,,3.2083
+2,Stable Chronic COPD,Stable Inlier,High+,Layer 2 v1,,0.9539
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Layer 2 v2,,2.426
+2,Stable Chronic COPD,Stable Inlier,High+,Layer 2 v2,,0.5113
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.4446
+2,Stable Chronic COPD,Stable Inlier,High+,Fuzzy_Tuned,,0.4015
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Hybrid v1,,6.3858
+2,Stable Chronic COPD,Stable Inlier,High+,Hybrid v1,,0.9642
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Hybrid v2,,6.2348
+2,Stable Chronic COPD,Stable Inlier,High+,Hybrid v2,,0.5319
+2,Stable Chronic COPD,Stable Inlier,Moderate+,Hybrid Fuzzy,,6.0152
+2,Stable Chronic COPD,Stable Inlier,High+,Hybrid Fuzzy,,0.4255
+2,Stable Chronic COPD,Stable Inlier,Moderate+,IF_Default,,0.6485
+2,Stable Chronic COPD,Stable Inlier,High+,IF_Default,,0.6485
+2,Stable Chronic COPD,Stable Inlier,Moderate+,IF_Tuned,,0.3843
+2,Stable Chronic COPD,Stable Inlier,High+,IF_Tuned,,0.3843
+2,Stable Chronic COPD,Stable Inlier,Moderate+,IF_Window,,0.6863
+2,Stable Chronic COPD,Stable Inlier,High+,IF_Window,,0.6863
+2,Stable Chronic COPD,Stable Inlier,Moderate+,LOF_Default,,0.9642
+2,Stable Chronic COPD,Stable Inlier,High+,LOF_Default,,0.9642
+2,Stable Chronic COPD,Stable Inlier,Moderate+,LOF_Tuned,,0.7103
+2,Stable Chronic COPD,Stable Inlier,High+,LOF_Tuned,,0.7103
+2,Stable Chronic COPD,Stable Inlier,Moderate+,LOF_Window,,1.1118
+2,Stable Chronic COPD,Stable Inlier,High+,LOF_Window,,1.1118
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Layer 1,1.0,0.0209
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Layer 1,1.0,0.0
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Layer 2 v1,1.0,2.49
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Layer 2 v1,1.0,0.6721
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Layer 2 v2,1.0,2.194
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Layer 2 v2,1.0,0.5154
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Fuzzy_Tuned,1.0,1.3338
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Fuzzy_Tuned,1.0,0.498
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Hybrid v1,1.0,2.49
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Hybrid v1,1.0,0.6721
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Hybrid v2,1.0,2.1975
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Hybrid v2,1.0,0.5154
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,Hybrid Fuzzy,1.0,1.3443
+3,Acute Hypertensive Crisis,Acute Crisis,High+,Hybrid Fuzzy,1.0,0.498
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,IF_Default,0.9,0.6303
+3,Acute Hypertensive Crisis,Acute Crisis,High+,IF_Default,0.9,0.6303
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,IF_Tuned,0.8667,0.2194
+3,Acute Hypertensive Crisis,Acute Crisis,High+,IF_Tuned,0.8667,0.2194
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,IF_Window,0.9333,0.3483
+3,Acute Hypertensive Crisis,Acute Crisis,High+,IF_Window,0.9333,0.3483
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,LOF_Default,1.0,0.707
+3,Acute Hypertensive Crisis,Acute Crisis,High+,LOF_Default,1.0,0.707
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,LOF_Tuned,1.0,0.3169
+3,Acute Hypertensive Crisis,Acute Crisis,High+,LOF_Tuned,1.0,0.3169
+3,Acute Hypertensive Crisis,Acute Crisis,Moderate+,LOF_Window,1.0,0.6791
+3,Acute Hypertensive Crisis,Acute Crisis,High+,LOF_Window,1.0,0.6791
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Layer 1,1.0,0.8741
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Layer 1,1.0,0.0
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Layer 2 v1,1.0,2.4134
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Layer 2 v1,1.0,0.693
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Layer 2 v2,1.0,2.6781
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Layer 2 v2,1.0,1.0169
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Fuzzy_Tuned,1.0,1.9015
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Fuzzy_Tuned,1.0,1.0935
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Hybrid v1,1.0,2.9985
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Hybrid v1,1.0,0.693
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Hybrid v2,1.0,3.0716
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Hybrid v2,1.0,1.0169
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,Hybrid Fuzzy,1.0,2.3925
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,Hybrid Fuzzy,1.0,1.0935
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,IF_Default,1.0,0.6547
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,IF_Default,1.0,0.6547
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,IF_Tuned,1.0,0.2194
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,IF_Tuned,1.0,0.2194
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,IF_Window,1.0,0.3622
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,IF_Window,1.0,0.3622
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,LOF_Default,1.0,0.8358
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,LOF_Default,1.0,0.8358
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,LOF_Tuned,1.0,0.3413
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,LOF_Tuned,1.0,0.3413
+4,Acute Sepsis / Severe Infection,Acute Crisis,Moderate+,LOF_Window,1.0,0.7244
+4,Acute Sepsis / Severe Infection,Acute Crisis,High+,LOF_Window,1.0,0.7244
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Layer 1,0.5687,0.0673
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Layer 1,0.3958,0.0
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Layer 2 v1,0.95,2.2795
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Layer 2 v1,0.7708,0.7404
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Layer 2 v2,0.9417,2.8449
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Layer 2 v2,0.8729,0.709
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Fuzzy_Tuned,0.9229,1.7276
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Fuzzy_Tuned,0.8708,0.6955
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Hybrid v1,0.95,2.2885
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Hybrid v1,0.8292,0.7404
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Hybrid v2,0.9417,2.8673
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Hybrid v2,0.8729,0.709
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,Hybrid Fuzzy,0.9229,1.7545
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,Hybrid Fuzzy,0.8708,0.6955
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,IF_Default,0.7562,0.4712
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,IF_Default,0.7562,0.4712
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,IF_Tuned,0.5625,0.2737
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,IF_Tuned,0.5625,0.2737
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,IF_Window,0.7708,0.4173
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,IF_Window,0.7708,0.4173
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,LOF_Default,0.8438,0.6641
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,LOF_Default,0.8438,0.6641
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,LOF_Tuned,0.5646,0.5205
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,LOF_Tuned,0.5646,0.5205
+5,Insidious Cardiovascular Drift,Gradual Drift,Moderate+,LOF_Window,0.7333,0.875
+5,Insidious Cardiovascular Drift,Gradual Drift,High+,LOF_Window,0.7333,0.875
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Layer 1,,0.223
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Layer 1,,0.0
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Layer 2 v1,,3.1088
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Layer 2 v1,,0.9574
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Layer 2 v2,,2.4534
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Layer 2 v2,,0.5936
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.4721
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Fuzzy_Tuned,,0.501
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Hybrid v1,,3.1431
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Hybrid v1,,0.9574
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Hybrid v2,,2.5667
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Hybrid v2,,0.5936
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,Hybrid Fuzzy,,1.5922
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,Hybrid Fuzzy,,0.501
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,IF_Default,,0.6657
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,IF_Default,,0.6657
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,IF_Tuned,,0.4324
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,IF_Tuned,,0.4324
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,IF_Window,,0.5868
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,IF_Window,,0.5868
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,LOF_Default,,0.9676
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,LOF_Default,,0.9676
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,LOF_Tuned,,0.6382
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,LOF_Tuned,,0.6382
+6,Well-Controlled Essential Hypertension,Stable Inlier,Moderate+,LOF_Window,,1.0672
+6,Well-Controlled Essential Hypertension,Stable Inlier,High+,LOF_Window,,1.0672
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Layer 1,,1.9833
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Layer 1,,0.0
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Layer 2 v1,,3.1328
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Layer 2 v1,,0.9574
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Layer 2 v2,,2.2922
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Layer 2 v2,,0.5284
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.3828
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Fuzzy_Tuned,,0.3912
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Hybrid v1,,3.9426
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Hybrid v1,,0.9574
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Hybrid v2,,3.4863
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Hybrid v2,,0.5284
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,Hybrid Fuzzy,,2.8549
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,Hybrid Fuzzy,,0.3912
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,IF_Default,,0.5799
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,IF_Default,,0.5799
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,IF_Tuned,,0.3225
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,IF_Tuned,,0.3225
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,IF_Window,,0.525
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,IF_Window,,0.525
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,LOF_Default,,0.8853
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,LOF_Default,,0.8853
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,LOF_Tuned,,0.5627
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,LOF_Tuned,,0.5627
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,Moderate+,LOF_Window,,0.8819
+7,Mild Baseline Tachycardia / Sedentary Senior,Stable Inlier,High+,LOF_Window,,0.8819
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Layer 1,,0.0069
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Layer 1,,0.0
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Layer 2 v1,,3.0059
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Layer 2 v1,,0.9093
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Layer 2 v2,,2.299
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Layer 2 v2,,0.5284
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.4446
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Fuzzy_Tuned,,0.4495
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Hybrid v1,,3.0059
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Hybrid v1,,0.9093
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Hybrid v2,,2.299
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Hybrid v2,,0.5284
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,Hybrid Fuzzy,,1.4446
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,Hybrid Fuzzy,,0.4495
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,IF_Default,,0.5696
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,IF_Default,,0.5696
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,IF_Tuned,,0.3363
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,IF_Tuned,,0.3363
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,IF_Window,,0.5456
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,IF_Window,,0.5456
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,LOF_Default,,0.875
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,LOF_Default,,0.875
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,LOF_Tuned,,0.6142
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,LOF_Tuned,,0.6142
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,Moderate+,LOF_Window,,1.0397
+8,Controlled Type 2 Diabetes Baseline,Stable Inlier,High+,LOF_Window,,1.0397
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Layer 1,,0.6417
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Layer 1,,0.0
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Layer 2 v1,,3.0882
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Layer 2 v1,,0.9539
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Layer 2 v2,,2.4637
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Layer 2 v2,,0.5044
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.6402
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Fuzzy_Tuned,,0.3534
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Hybrid v1,,3.2049
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Hybrid v1,,0.9539
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Hybrid v2,,2.7176
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Hybrid v2,,0.5044
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,Hybrid Fuzzy,,1.9422
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,Hybrid Fuzzy,,0.3534
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,IF_Default,,0.6245
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,IF_Default,,0.6245
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,IF_Tuned,,0.3431
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,IF_Tuned,,0.3431
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,IF_Window,,0.5559
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,IF_Window,,0.5559
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,LOF_Default,,0.8887
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,LOF_Default,,0.8887
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,LOF_Tuned,,0.5902
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,LOF_Tuned,,0.5902
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,Moderate+,LOF_Window,,0.9882
+9,Athletic Senior with Physiological Sinus Bradycardia,Stable Inlier,High+,LOF_Window,,0.9882
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Layer 1,0.8229,1.5974
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Layer 1,0.4542,0.0
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Layer 2 v1,0.9083,2.6923
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Layer 2 v1,0.6521,0.8974
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Layer 2 v2,0.9062,2.6429
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Layer 2 v2,0.8208,0.534
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Fuzzy_Tuned,0.8854,1.5526
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Fuzzy_Tuned,0.8187,0.4891
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Hybrid v1,0.9229,3.7513
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Hybrid v1,0.7375,0.8974
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Hybrid v2,0.9187,3.5449
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Hybrid v2,0.8208,0.534
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,Hybrid Fuzzy,0.8979,2.7327
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,Hybrid Fuzzy,0.8187,0.4891
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,IF_Default,0.5708,0.3814
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,IF_Default,0.5708,0.3814
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,IF_Tuned,0.4229,0.2558
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,IF_Tuned,0.4229,0.2558
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,IF_Window,0.6146,0.4263
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,IF_Window,0.6146,0.4263
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,LOF_Default,0.7271,0.6551
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,LOF_Default,0.7271,0.6551
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,LOF_Tuned,0.4771,0.4846
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,LOF_Tuned,0.4771,0.4846
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,Moderate+,LOF_Window,0.6854,0.884
+10,Insidious Hypoxic Drift / Subacute Pleural Effusion,Gradual Drift,High+,LOF_Window,0.6854,0.884
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Layer 1,0.15,0.3455
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Layer 1,0.0625,0.0
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Layer 2 v1,0.8833,2.6429
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Layer 2 v1,0.5771,0.8212
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Layer 2 v2,0.9125,2.4365
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Layer 2 v2,0.8104,0.5968
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Fuzzy_Tuned,0.8688,1.4673
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Fuzzy_Tuned,0.8125,0.5115
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Hybrid v1,0.8833,2.7103
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Hybrid v1,0.5771,0.8212
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Hybrid v2,0.9146,2.5712
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Hybrid v2,0.8104,0.5968
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,Hybrid Fuzzy,0.8688,1.6109
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,Hybrid Fuzzy,0.8125,0.5115
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,IF_Default,0.6062,0.3994
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,IF_Default,0.6062,0.3994
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,IF_Tuned,0.4104,0.2603
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,IF_Tuned,0.4104,0.2603
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,IF_Window,0.5083,0.4083
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,IF_Window,0.5083,0.4083
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,LOF_Default,0.6979,0.7449
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,LOF_Default,0.6979,0.7449
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,LOF_Tuned,0.4688,0.4532
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,LOF_Tuned,0.4688,0.4532
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,Moderate+,LOF_Window,0.6292,0.7673
+11,Insidious Low-Grade Pyrexia / Occult Bacteremia,Gradual Drift,High+,LOF_Window,0.6292,0.7673
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Layer 1,0.0896,0.2647
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Layer 1,0.0646,0.0
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Layer 2 v1,0.9104,2.9481
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Layer 2 v1,0.5896,0.8391
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Layer 2 v2,0.9458,2.1314
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Layer 2 v2,0.875,0.5519
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Fuzzy_Tuned,0.9229,1.3596
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Fuzzy_Tuned,0.8625,0.5115
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Hybrid v1,0.9125,2.9929
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Hybrid v1,0.5896,0.8391
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Hybrid v2,0.9479,2.2391
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Hybrid v2,0.875,0.5519
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,Hybrid Fuzzy,0.9271,1.4897
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,Hybrid Fuzzy,0.8625,0.5115
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,IF_Default,0.3167,0.4532
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,IF_Default,0.3167,0.4532
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,IF_Tuned,0.2083,0.2737
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,IF_Tuned,0.2083,0.2737
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,IF_Window,0.4417,0.4532
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,IF_Window,0.4417,0.4532
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,LOF_Default,0.5583,0.7673
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,LOF_Default,0.5583,0.7673
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,LOF_Tuned,0.3646,0.5071
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,LOF_Tuned,0.3646,0.5071
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,Moderate+,LOF_Window,0.5917,0.8032
+12,Insidious Isolated Systolic Hypertensive Creep,Gradual Drift,High+,LOF_Window,0.5917,0.8032
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Layer 1,1.0,0.895
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Layer 1,1.0,0.0
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Layer 2 v1,1.0,2.6259
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Layer 2 v1,1.0,0.7488
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Layer 2 v2,1.0,2.1766
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Layer 2 v2,1.0,0.4527
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Fuzzy_Tuned,1.0,1.1841
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Fuzzy_Tuned,1.0,0.3587
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Hybrid v1,1.0,3.0542
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Hybrid v1,1.0,0.7488
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Hybrid v2,1.0,2.6711
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Hybrid v2,1.0,0.4527
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,Hybrid Fuzzy,1.0,1.8388
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,Hybrid Fuzzy,1.0,0.3587
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,IF_Default,0.9667,0.5154
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,IF_Default,0.9667,0.5154
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,IF_Tuned,0.9,0.2473
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,IF_Tuned,0.9,0.2473
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,IF_Window,0.9667,0.3552
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,IF_Window,0.9667,0.3552
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,LOF_Default,1.0,0.7418
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,LOF_Default,1.0,0.7418
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,LOF_Tuned,1.0,0.4597
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,LOF_Tuned,1.0,0.4597
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,Moderate+,LOF_Window,1.0,0.7174
+13,Isolated Acute Delirium / Confusion Escalator Crisis,Acute Crisis,High+,LOF_Window,1.0,0.7174
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Layer 1,1.0,5.8682
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Layer 1,1.0,0.1289
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Layer 2 v1,1.0,2.6154
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Layer 2 v1,1.0,0.902
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Layer 2 v2,1.0,2.2672
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Layer 2 v2,1.0,0.5711
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Fuzzy_Tuned,1.0,1.4488
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Fuzzy_Tuned,1.0,0.4736
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Hybrid v1,1.0,6.4706
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Hybrid v1,1.0,0.9995
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Hybrid v2,1.0,6.3383
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Hybrid v2,1.0,0.6687
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,Hybrid Fuzzy,1.0,6.1886
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,Hybrid Fuzzy,1.0,0.5711
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,IF_Default,0.9333,0.5468
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,IF_Default,0.9333,0.5468
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,IF_Tuned,0.9333,0.2821
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,IF_Tuned,0.9333,0.2821
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,IF_Window,0.8667,0.4144
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,IF_Window,0.8667,0.4144
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,LOF_Default,1.0,0.8776
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,LOF_Default,1.0,0.8776
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,LOF_Tuned,1.0,0.5015
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,LOF_Tuned,1.0,0.5015
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,Moderate+,LOF_Window,1.0,0.8498
+14,Acute Exacerbation of COPD on Scale 2 (AECOPD),Acute Crisis,High+,LOF_Window,1.0,0.8498
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Layer 1,1.0,0.3378
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Layer 1,1.0,0.0
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Layer 2 v1,1.0,2.4796
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Layer 2 v1,1.0,0.6652
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Layer 2 v2,1.0,2.1697
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Layer 2 v2,1.0,0.5085
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Fuzzy_Tuned,1.0,1.3234
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Fuzzy_Tuned,1.0,0.5154
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Hybrid v1,1.0,2.5597
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Hybrid v1,1.0,0.6652
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Hybrid v2,1.0,2.3159
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Hybrid v2,1.0,0.5085
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,Hybrid Fuzzy,1.0,1.508
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,Hybrid Fuzzy,1.0,0.5154
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,IF_Default,0.9667,0.5572
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,IF_Default,0.9667,0.5572
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,IF_Tuned,0.9,0.2194
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,IF_Tuned,0.9,0.2194
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,IF_Window,0.8667,0.3448
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,IF_Window,0.8667,0.3448
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,LOF_Default,1.0,0.6896
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,LOF_Default,1.0,0.6896
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,LOF_Tuned,1.0,0.3517
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,LOF_Tuned,1.0,0.3517
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,Moderate+,LOF_Window,1.0,0.6164
+15,Acute Hypotensive Shock / Syncope,Acute Crisis,High+,LOF_Window,1.0,0.6164
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Layer 1,,0.3466
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Layer 1,,0.0
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Layer 2 v1,,3.1706
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Layer 2 v1,,0.9985
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Layer 2 v2,,2.3059
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Layer 2 v2,,0.5387
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Fuzzy_Tuned,,1.5098
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Fuzzy_Tuned,,0.4426
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Hybrid v1,,3.198
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Hybrid v1,,0.9985
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Hybrid v2,,2.4397
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Hybrid v2,,0.5387
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,Hybrid Fuzzy,,1.6779
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,Hybrid Fuzzy,,0.4426
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,IF_Default,,0.6245
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,IF_Default,,0.6245
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,IF_Tuned,,0.3603
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,IF_Tuned,,0.3603
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,IF_Window,,0.5559
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,IF_Window,,0.5559
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,LOF_Default,,0.899
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,LOF_Default,,0.899
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,LOF_Tuned,,0.6314
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,LOF_Tuned,,0.6314
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,Moderate+,LOF_Window,,0.9848
+16,Labile Blood Pressure / Autonomic Volatility Inlier,Hard Negative,High+,LOF_Window,,0.9848
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Layer 1,,0.199
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Layer 1,,0.0
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Layer 2 v1,,3.1603
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Layer 2 v1,,0.9505
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Layer 2 v2,,2.4191
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Layer 2 v2,,0.5422
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Fuzzy_Tuned,,1.5029
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Fuzzy_Tuned,,0.4392
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Hybrid v1,,3.1603
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Hybrid v1,,0.9505
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Hybrid v2,,2.4569
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Hybrid v2,,0.5422
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,Hybrid Fuzzy,,1.5613
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,Hybrid Fuzzy,,0.4392
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,IF_Default,,0.7034
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,IF_Default,,0.7034
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,IF_Tuned,,0.4152
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,IF_Tuned,,0.4152
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,IF_Window,,0.5593
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,IF_Window,,0.5593
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,LOF_Default,,0.8338
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,LOF_Default,,0.8338
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,LOF_Tuned,,0.5971
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,LOF_Tuned,,0.5971
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,Moderate+,LOF_Window,,0.9814
+17,High Respiratory Sinus Arrhythmia Inlier,Hard Negative,High+,LOF_Window,,0.9814
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Layer 1,,3.9907
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Layer 1,,0.0343
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Layer 2 v1,,3.2324
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Layer 2 v1,,0.9779
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Layer 2 v2,,2.299
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Layer 2 v2,,0.549
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Fuzzy_Tuned,,1.5167
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Fuzzy_Tuned,,0.4392
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Hybrid v1,,5.25
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Hybrid v1,,0.9848
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Hybrid v2,,4.8863
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Hybrid v2,,0.573
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,Hybrid Fuzzy,,4.6186
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,Hybrid Fuzzy,,0.4632
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,IF_Default,,0.573
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,IF_Default,,0.573
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,IF_Tuned,,0.3603
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,IF_Tuned,,0.3603
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,IF_Window,,0.6039
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,IF_Window,,0.6039
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,LOF_Default,,0.8681
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,LOF_Default,,0.8681
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,LOF_Tuned,,0.6245
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,LOF_Tuned,,0.6245
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,Moderate+,LOF_Window,,0.9642
+18,Chronic Borderline Tachypneic Inlier with Kyphoscoliosis,Hard Negative,High+,LOF_Window,,0.9642
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Layer 1,,0.2127
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Layer 1,,0.0
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Layer 2 v1,,2.6284
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Layer 2 v1,,0.8338
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Layer 2 v2,,2.1926
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Layer 2 v2,,0.5216
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Fuzzy_Tuned,,1.2799
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Fuzzy_Tuned,,0.4838
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Hybrid v1,,2.6319
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Hybrid v1,,0.8338
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Hybrid v2,,2.2201
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Hybrid v2,,0.5216
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,Hybrid Fuzzy,,1.3279
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,Hybrid Fuzzy,,0.4838
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,IF_Default,,0.5696
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,IF_Default,,0.5696
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,IF_Tuned,,0.35
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,IF_Tuned,,0.35
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,IF_Window,,0.3877
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,IF_Window,,0.3877
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,LOF_Default,,0.8029
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,LOF_Default,,0.8029
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,LOF_Tuned,,0.4941
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,LOF_Tuned,,0.4941
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,Moderate+,LOF_Window,,0.6794
+19,Single-Day Exertional / Dehydration Blip,Transient Blip,High+,LOF_Window,,0.6794
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Layer 1,,0.0583
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Layer 1,,0.0
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Layer 2 v1,,2.9922
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Layer 2 v1,,0.8201
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Layer 2 v2,,2.2887
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Layer 2 v2,,0.5559
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Fuzzy_Tuned,,1.4377
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Fuzzy_Tuned,,0.4392
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Hybrid v1,,2.9922
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Hybrid v1,,0.8201
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Hybrid v2,,2.2956
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Hybrid v2,,0.5559
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,Hybrid Fuzzy,,1.448
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,Hybrid Fuzzy,,0.4392
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,IF_Default,,0.6142
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,IF_Default,,0.6142
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,IF_Tuned,,0.3225
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,IF_Tuned,,0.3225
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,IF_Window,,0.4632
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,IF_Window,,0.4632
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,LOF_Default,,0.8407
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,LOF_Default,,0.8407
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,LOF_Tuned,,0.5284
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,LOF_Tuned,,0.5284
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,Moderate+,LOF_Window,,0.9093
+20,Single-Day Post-Vaccine Reactogenicity Blip,Transient Blip,High+,LOF_Window,,0.9093
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Layer 1,,1.2902
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Layer 1,,0.0
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Layer 2 v1,,3.1877
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Layer 2 v1,,0.9471
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Layer 2 v2,,2.5529
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Layer 2 v2,,0.6279
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.6265
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Fuzzy_Tuned,,0.5422
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Hybrid v1,,3.7745
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Hybrid v1,,0.9471
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Hybrid v2,,3.2392
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Hybrid v2,,0.6279
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,Hybrid Fuzzy,,2.4877
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,Hybrid Fuzzy,,0.5422
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,IF_Default,,0.6279
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,IF_Default,,0.6279
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,IF_Tuned,,0.3672
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,IF_Tuned,,0.3672
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,IF_Window,,0.5319
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,IF_Window,,0.5319
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,LOF_Default,,0.8784
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,LOF_Default,,0.8784
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,LOF_Tuned,,0.5799
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,LOF_Tuned,,0.5799
+21,Oldest-Old Normotensive Female,Stable Inlier,Moderate+,LOF_Window,,0.9985
+21,Oldest-Old Normotensive Female,Stable Inlier,High+,LOF_Window,,0.9985
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Layer 1,,0.2333
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Layer 1,,0.0
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Layer 2 v1,,3.2495
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Layer 2 v1,,0.9608
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Layer 2 v2,,2.3539
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Layer 2 v2,,0.4804
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Fuzzy_Tuned,,1.4377
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Fuzzy_Tuned,,0.4015
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Hybrid v1,,3.2598
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Hybrid v1,,0.9608
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Hybrid v2,,2.45
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Hybrid v2,,0.4804
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,Hybrid Fuzzy,,1.551
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,Hybrid Fuzzy,,0.4015
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,IF_Default,,0.5971
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,IF_Default,,0.5971
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,IF_Tuned,,0.3569
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,IF_Tuned,,0.3569
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,IF_Window,,0.5387
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,IF_Window,,0.5387
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,LOF_Default,,0.851
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,LOF_Default,,0.851
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,LOF_Tuned,,0.5559
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,LOF_Tuned,,0.5559
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,Moderate+,LOF_Window,,0.9093
+22,Treated Stage 1 Hypertension with Diurnal Stability,Stable Inlier,High+,LOF_Window,,0.9093
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Layer 1,0.4533,0.9736
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Layer 1,0.4,0.0
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Layer 2 v1,0.9267,2.273
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Layer 2 v1,0.7633,0.7402
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Layer 2 v2,0.9067,2.2529
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Layer 2 v2,0.8133,0.6759
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Fuzzy_Tuned,0.88,1.4563
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Fuzzy_Tuned,0.8067,0.6437
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Hybrid v1,0.93,2.7195
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Hybrid v1,0.7833,0.7402
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Hybrid v2,0.9133,2.7759
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Hybrid v2,0.8133,0.6759
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,Hybrid Fuzzy,0.8867,2.1121
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,Hybrid Fuzzy,0.8067,0.6437
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,IF_Default,0.61,0.3983
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,IF_Default,0.61,0.3983
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,IF_Tuned,0.48,0.2092
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,IF_Tuned,0.48,0.2092
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,IF_Window,0.5533,0.3621
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,IF_Window,0.5533,0.3621
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,LOF_Default,0.75,0.6397
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,LOF_Default,0.75,0.6397
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,LOF_Tuned,0.59,0.3741
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,LOF_Tuned,0.59,0.3741
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,Moderate+,LOF_Window,0.8133,0.7161
+23,Creeping Pyrexic Drift with Urosepsis Decompensation,Gradual Drift,High+,LOF_Window,0.8133,0.7161
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Layer 1,0.8396,2.4769
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Layer 1,0.5104,0.0
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Layer 2 v1,0.9271,2.1763
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Layer 2 v1,0.7167,0.7045
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Layer 2 v2,0.9187,2.8179
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Layer 2 v2,0.8479,0.5071
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Fuzzy_Tuned,0.8979,1.6513
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Fuzzy_Tuned,0.8458,0.4936
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Hybrid v1,0.9437,4.1776
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Hybrid v1,0.7958,0.7045
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Hybrid v2,0.9354,3.9891
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Hybrid v2,0.8479,0.5071
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,Hybrid Fuzzy,0.9229,3.3923
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,Hybrid Fuzzy,0.8458,0.4936
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,IF_Default,0.7,0.4263
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,IF_Default,0.7,0.4263
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,IF_Tuned,0.5042,0.2692
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,IF_Tuned,0.5042,0.2692
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,IF_Window,0.7375,0.4128
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,IF_Window,0.7375,0.4128
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,LOF_Default,0.7937,0.5744
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,LOF_Default,0.7937,0.5744
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,LOF_Tuned,0.4938,0.4442
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,LOF_Tuned,0.4938,0.4442
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,Moderate+,LOF_Window,0.7,0.7314
+24,Combined Cardiopulmonary Congestive Drift,Gradual Drift,High+,LOF_Window,0.7,0.7314
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Layer 1,0.0406,0.0519
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Layer 1,0.0312,0.0
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Layer 2 v1,0.5802,3.4352
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Layer 2 v1,0.2156,1.1148
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Layer 2 v2,0.8406,2.7287
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Layer 2 v2,0.5437,0.7778
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Fuzzy_Tuned,0.7438,1.9574
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Fuzzy_Tuned,0.576,0.7454
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Hybrid v1,0.5802,3.4352
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Hybrid v1,0.2156,1.1148
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Hybrid v2,0.8417,2.7352
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Hybrid v2,0.5437,0.7778
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,Hybrid Fuzzy,0.7448,1.9704
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,Hybrid Fuzzy,0.576,0.7454
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,IF_Default,0.1479,0.713
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,IF_Default,0.1479,0.713
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,IF_Tuned,0.0854,0.4537
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,IF_Tuned,0.0854,0.4537
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,IF_Window,0.2021,0.6806
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,IF_Window,0.2021,0.6806
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,LOF_Default,0.2188,1.1472
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,LOF_Default,0.2188,1.1472
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,LOF_Tuned,0.1271,0.8491
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,LOF_Tuned,0.1271,0.8491
+25,Baseline-Absorbed Slow Drift,Gradual Drift,Moderate+,LOF_Window,0.2281,1.3028
+25,Baseline-Absorbed Slow Drift,Gradual Drift,High+,LOF_Window,0.2281,1.3028
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Layer 1,,1.0088
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Layer 1,,0.0
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Layer 2 v1,,3.3833
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Layer 2 v1,,1.1632
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Layer 2 v2,,3.4142
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Layer 2 v2,,1.5613
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Fuzzy_Tuned,,2.6765
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Fuzzy_Tuned,,1.6436
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Hybrid v1,,3.7265
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Hybrid v1,,1.1632
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Hybrid v2,,3.6922
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Hybrid v2,,1.5613
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,Hybrid Fuzzy,,3.0299
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,Hybrid Fuzzy,,1.6436
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,IF_Default,,0.7618
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,IF_Default,,0.7618
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,IF_Tuned,,0.5147
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,IF_Tuned,,0.5147
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,IF_Window,,0.8407
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,IF_Window,,0.8407
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,LOF_Default,,1.1083
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,LOF_Default,,1.1083
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,LOF_Tuned,,0.7652
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,LOF_Tuned,,0.7652
+26,Benign Regime Shift (New Medication),Stable Inlier,Moderate+,LOF_Window,,1.3074
+26,Benign Regime Shift (New Medication),Stable Inlier,High+,LOF_Window,,1.3074
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Layer 1,,0.0515
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Layer 1,,0.0
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Layer 2 v1,,3.6613
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Layer 2 v1,,1.225
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Layer 2 v2,,5.5554
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Layer 2 v2,,3.0608
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Fuzzy_Tuned,,4.6358
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Fuzzy_Tuned,,3.2873
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Hybrid v1,,3.6613
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Hybrid v1,,1.225
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Hybrid v2,,5.5554
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Hybrid v2,,3.0608
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,Hybrid Fuzzy,,4.6358
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,Hybrid Fuzzy,,3.2873
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,IF_Default,,1.0088
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,IF_Default,,1.0088
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,IF_Tuned,,0.6451
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,IF_Tuned,,0.6451
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,IF_Window,,1.0946
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,IF_Window,,1.0946
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,LOF_Default,,1.2833
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,LOF_Default,,1.2833
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,LOF_Tuned,,0.9676
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,LOF_Tuned,,0.9676
+27,Autocorrelated AR(1) Inlier,Hard Negative,Moderate+,LOF_Window,,1.702
+27,Autocorrelated AR(1) Inlier,Hard Negative,High+,LOF_Window,,1.702
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Layer 1,,0.0549
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Layer 1,,0.0
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Layer 2 v1,,3.15
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Layer 2 v1,,0.9539
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Layer 2 v2,,2.3162
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Layer 2 v2,,0.4701
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Fuzzy_Tuned,,1.4686
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Fuzzy_Tuned,,0.3912
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Hybrid v1,,3.15
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Hybrid v1,,0.9539
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Hybrid v2,,2.323
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Hybrid v2,,0.4701
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,Hybrid Fuzzy,,1.4824
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,Hybrid Fuzzy,,0.3912
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,IF_Default,,0.5765
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,IF_Default,,0.5765
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,IF_Tuned,,0.3534
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,IF_Tuned,,0.3534
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,IF_Window,,0.5181
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,IF_Window,,0.5181
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,LOF_Default,,0.8647
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,LOF_Default,,0.8647
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,LOF_Tuned,,0.5559
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,LOF_Tuned,,0.5559
+28,Weekly-Pattern Weekend Inlier,Hard Negative,Moderate+,LOF_Window,,0.9608
+28,Weekly-Pattern Weekend Inlier,Hard Negative,High+,LOF_Window,,0.9608
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Layer 1,0.1437,0.0583
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Layer 1,0.0625,0.0
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Layer 2 v1,0.7292,2.7237
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Layer 2 v1,0.3563,0.8032
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Layer 2 v2,0.8229,2.2705
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Layer 2 v2,0.6708,0.6103
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Fuzzy_Tuned,0.7833,1.4538
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Fuzzy_Tuned,0.6813,0.5474
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Hybrid v1,0.7292,2.7551
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Hybrid v1,0.3563,0.8032
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Hybrid v2,0.8229,2.2929
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Hybrid v2,0.6708,0.6103
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,Hybrid Fuzzy,0.7833,1.4853
+29,Two-Vital Subtle Drift,Gradual Drift,High+,Hybrid Fuzzy,0.6813,0.5474
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,IF_Default,0.3583,0.4577
+29,Two-Vital Subtle Drift,Gradual Drift,High+,IF_Default,0.3583,0.4577
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,IF_Tuned,0.2417,0.2558
+29,Two-Vital Subtle Drift,Gradual Drift,High+,IF_Tuned,0.2417,0.2558
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,IF_Window,0.3208,0.3994
+29,Two-Vital Subtle Drift,Gradual Drift,High+,IF_Window,0.3208,0.3994
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,LOF_Default,0.4125,0.7538
+29,Two-Vital Subtle Drift,Gradual Drift,High+,LOF_Default,0.4125,0.7538
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,LOF_Tuned,0.3021,0.4846
+29,Two-Vital Subtle Drift,Gradual Drift,High+,LOF_Tuned,0.3021,0.4846
+29,Two-Vital Subtle Drift,Gradual Drift,Moderate+,LOF_Window,0.4688,0.7987
+29,Two-Vital Subtle Drift,Gradual Drift,High+,LOF_Window,0.4688,0.7987
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Layer 1,,0.2025
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Layer 1,,0.0137
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Layer 2 v1,,3.3044
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Layer 2 v1,,1.5167
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Layer 2 v2,,2.498
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Layer 2 v2,,1.0294
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Fuzzy_Tuned,,1.7534
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Fuzzy_Tuned,,0.8716
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Hybrid v1,,3.3078
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Hybrid v1,,1.5167
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Hybrid v2,,2.5083
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Hybrid v2,,1.0294
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,Hybrid Fuzzy,,1.7775
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,Hybrid Fuzzy,,0.8716
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,IF_Default,,0.4152
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,IF_Default,,0.4152
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,IF_Tuned,,0.2574
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,IF_Tuned,,0.2574
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,IF_Window,,0.3397
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,IF_Window,,0.3397
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,LOF_Default,,0.8887
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,LOF_Default,,0.8887
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,LOF_Tuned,,0.7
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,LOF_Tuned,,0.7
+30,Heavy-Tailed Student-t Inlier,Hard Negative,Moderate+,LOF_Window,,0.9642
+30,Heavy-Tailed Student-t Inlier,Hard Negative,High+,LOF_Window,,0.9642
+31,Short Fast Decline,Gradual Drift,Moderate+,Layer 1,0.7619,1.2585
+31,Short Fast Decline,Gradual Drift,High+,Layer 1,0.3762,0.0
+31,Short Fast Decline,Gradual Drift,Moderate+,Layer 2 v1,0.9333,2.6852
+31,Short Fast Decline,Gradual Drift,High+,Layer 2 v1,0.7905,0.8607
+31,Short Fast Decline,Gradual Drift,Moderate+,Layer 2 v2,0.919,2.2339
+31,Short Fast Decline,Gradual Drift,High+,Layer 2 v2,0.8048,0.6044
+31,Short Fast Decline,Gradual Drift,Moderate+,Fuzzy_Tuned,0.8762,1.4612
+31,Short Fast Decline,Gradual Drift,High+,Fuzzy_Tuned,0.781,0.547
+31,Short Fast Decline,Gradual Drift,Moderate+,Hybrid v1,0.9333,3.6071
+31,Short Fast Decline,Gradual Drift,High+,Hybrid v1,0.7905,0.8607
+31,Short Fast Decline,Gradual Drift,Moderate+,Hybrid v2,0.9238,3.0372
+31,Short Fast Decline,Gradual Drift,High+,Hybrid v2,0.8048,0.6044
+31,Short Fast Decline,Gradual Drift,Moderate+,Hybrid Fuzzy,0.8905,2.4213
+31,Short Fast Decline,Gradual Drift,High+,Hybrid Fuzzy,0.781,0.547
+31,Short Fast Decline,Gradual Drift,Moderate+,IF_Default,0.6143,0.5087
+31,Short Fast Decline,Gradual Drift,High+,IF_Default,0.6143,0.5087
+31,Short Fast Decline,Gradual Drift,Moderate+,IF_Tuned,0.4286,0.2525
+31,Short Fast Decline,Gradual Drift,High+,IF_Tuned,0.4286,0.2525
+31,Short Fast Decline,Gradual Drift,Moderate+,IF_Window,0.6048,0.3366
+31,Short Fast Decline,Gradual Drift,High+,IF_Window,0.6048,0.3366
+31,Short Fast Decline,Gradual Drift,Moderate+,LOF_Default,0.8048,0.6885
+31,Short Fast Decline,Gradual Drift,High+,LOF_Default,0.8048,0.6885
+31,Short Fast Decline,Gradual Drift,Moderate+,LOF_Tuned,0.7,0.4284
+31,Short Fast Decline,Gradual Drift,High+,LOF_Tuned,0.7,0.4284
+31,Short Fast Decline,Gradual Drift,Moderate+,LOF_Window,0.8286,0.677
+31,Short Fast Decline,Gradual Drift,High+,LOF_Window,0.8286,0.677
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Layer 1,0.0067,0.063
+32,Short Sustained Excursion,Gradual Drift,High+,Layer 1,0.0,0.0
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Layer 2 v1,0.9,3.0778
+32,Short Sustained Excursion,Gradual Drift,High+,Layer 2 v1,0.6133,0.8741
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Layer 2 v2,0.98,2.4222
+32,Short Sustained Excursion,Gradual Drift,High+,Layer 2 v2,0.9267,0.5889
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Fuzzy_Tuned,0.9733,1.5111
+32,Short Sustained Excursion,Gradual Drift,High+,Fuzzy_Tuned,0.8933,0.5074
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Hybrid v1,0.9,3.0778
+32,Short Sustained Excursion,Gradual Drift,High+,Hybrid v1,0.6133,0.8741
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Hybrid v2,0.98,2.4333
+32,Short Sustained Excursion,Gradual Drift,High+,Hybrid v2,0.9267,0.5889
+32,Short Sustained Excursion,Gradual Drift,Moderate+,Hybrid Fuzzy,0.9733,1.537
+32,Short Sustained Excursion,Gradual Drift,High+,Hybrid Fuzzy,0.8933,0.5074
+32,Short Sustained Excursion,Gradual Drift,Moderate+,IF_Default,0.3,0.6
+32,Short Sustained Excursion,Gradual Drift,High+,IF_Default,0.3,0.6
+32,Short Sustained Excursion,Gradual Drift,Moderate+,IF_Tuned,0.1467,0.3519
+32,Short Sustained Excursion,Gradual Drift,High+,IF_Tuned,0.1467,0.3519
+32,Short Sustained Excursion,Gradual Drift,Moderate+,IF_Window,0.3667,0.4519
+32,Short Sustained Excursion,Gradual Drift,High+,IF_Window,0.3667,0.4519
+32,Short Sustained Excursion,Gradual Drift,Moderate+,LOF_Default,0.54,0.7926
+32,Short Sustained Excursion,Gradual Drift,High+,LOF_Default,0.54,0.7926
+32,Short Sustained Excursion,Gradual Drift,Moderate+,LOF_Tuned,0.34,0.5519
+32,Short Sustained Excursion,Gradual Drift,High+,LOF_Tuned,0.34,0.5519
+32,Short Sustained Excursion,Gradual Drift,Moderate+,LOF_Window,0.7,0.863
+32,Short Sustained Excursion,Gradual Drift,High+,LOF_Window,0.7,0.863

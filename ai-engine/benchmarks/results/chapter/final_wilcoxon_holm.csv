@@ -1,0 +1,217 @@
+Cohort,Threshold,Metric,Comparison,diff_mean,w_stat,rank_biserial_r,p_raw,p_holm,sig_holm_05
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Layer 1,0.4168,0.0,1.0,1.707294403549849e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v1,0.0119,82.5,0.5299,0.01776245903859499,0.03552491807718998,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0063,0.0,1.0,0.0020810527278621576,0.006243158183586473,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,0.0305,2.5,0.9892,2.104200184826171e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Hybrid v1,0.006,98.0,0.3467,0.13413503668567153,0.13413503668567153,False
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,0.0228,11.0,0.9458,1.1263947425482392e-05,4.505578970192957e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs IF_Default,0.3221,0.0,1.0,1.711606992411454e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs IF_Tuned,0.4793,0.0,1.0,1.7159286750586906e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs IF_Window,0.3088,0.0,1.0,1.7019164327509632e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs LOF_Default,0.1919,0.0,1.0,1.6530995771390012e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs LOF_Tuned,0.4196,0.0,1.0,1.7191759138770554e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,sensitivity,Hybrid v3 vs LOF_Window,0.2326,0.0,1.0,1.7094495621956692e-06,1.9837194925668014e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Layer 1,-0.2711,0.0,-1.0,1.7311263949197288e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Layer 2 v1,-0.0366,0.0,-1.0,1.7311263949197288e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Layer 2 v2,-0.1026,0.0,-1.0,1.7278603148724103e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.232,0.0,-1.0,1.7278603148724103e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Hybrid v1,0.0549,0.0,1.0,1.7300371292901245e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.1065,0.0,-1.0,1.7256857880058036e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs IF_Default,-0.3615,0.0,-1.0,1.732216233144114e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs IF_Tuned,-0.398,0.0,-1.0,1.7311263949197288e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs IF_Window,-0.3748,0.0,-1.0,1.7245993818153558e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs LOF_Default,-0.3267,0.0,-1.0,1.7289484360195754e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs LOF_Tuned,-0.3682,0.0,-1.0,1.7333066441991056e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,specificity,Hybrid v3 vs LOF_Window,-0.3186,0.0,-1.0,1.7311263949197288e-06,2.069519258178427e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Layer 1,1.8975,0.0,1.0,1.7333066441991056e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v1,0.2563,0.0,1.0,1.732216233144114e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.7181,0.0,1.0,1.726772765612998e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,1.6241,0.0,1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid v1,-0.3841,0.0,-1.0,1.7333066441991056e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.7455,0.0,1.0,1.7311263949197288e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs IF_Default,2.5304,0.0,1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs IF_Tuned,2.7859,0.0,1.0,1.732216233144114e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs IF_Window,2.6236,0.0,1.0,1.726772765612998e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Default,2.2872,0.0,1.0,1.732216233144114e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Tuned,2.5777,0.0,1.0,1.732216233144114e-06,1.726772765612998e-05,True
+A_1_24,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Window,2.23,0.0,1.0,1.732216233144114e-06,1.726772765612998e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs Layer 1,0.5049,0.0,1.0,1.7083716990437344e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs Layer 2 v1,0.1604,0.0,1.0,1.7105279932400777e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0,0.0,0.0,1.0,1.0,False
+A_1_24,High+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,0.0035,93.5,0.2609,0.27878211875350745,0.8363463562605223,False
+A_1_24,High+,sensitivity,Hybrid v3 vs Hybrid v1,0.1207,0.0,1.0,1.7029908934686465e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,0.0035,93.5,0.2609,0.27878211875350745,0.8363463562605223,False
+A_1_24,High+,sensitivity,Hybrid v3 vs IF_Default,0.2389,0.0,1.0,1.711606992411454e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs IF_Tuned,0.3961,0.0,1.0,1.7224282827430733e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs IF_Window,0.2256,0.0,1.0,1.711606992411454e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs LOF_Default,0.1088,1.0,0.9957,1.8840618159033555e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs LOF_Tuned,0.3365,0.0,1.0,1.6976242500698797e-06,2.012831579041428e-05,True
+A_1_24,High+,sensitivity,Hybrid v3 vs LOF_Window,0.1495,0.0,1.0,1.6773596492011899e-06,2.012831579041428e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs Layer 1,-0.0804,0.0,-1.0,1.7213435893906393e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs Layer 2 v1,0.0412,0.0,1.0,1.7202594665136766e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs Layer 2 v2,-0.0009,0.0,-1.0,3.472488440292737e-05,0.00010417465320878212,True
+A_1_24,High+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.0108,0.0,-1.0,1.7159286750586906e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs Hybrid v1,0.042,0.0,1.0,1.7256857880058036e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.0099,0.0,-1.0,1.7191759138770554e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs IF_Default,-0.0003,179.0,-0.0529,0.8100019477492725,0.8100019477492725,False
+A_1_24,High+,specificity,Hybrid v3 vs IF_Tuned,-0.0368,0.0,-1.0,1.726772765612998e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs IF_Window,-0.0136,1.0,-0.9957,1.917328010935302e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs LOF_Default,0.0345,0.0,1.0,1.7278603148724103e-06,2.0591144100704286e-05,True
+A_1_24,High+,specificity,Hybrid v3 vs LOF_Tuned,-0.007,47.0,-0.7978,0.00013561470618556878,0.00027122941237113756,True
+A_1_24,High+,specificity,Hybrid v3 vs LOF_Window,0.0427,0.0,1.0,1.726772765612998e-06,2.0591144100704286e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Layer 1,0.5625,0.0,1.0,1.7213435893906393e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Layer 2 v1,-0.2887,0.0,-1.0,1.726772765612998e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.0062,0.0,1.0,3.6435067061064905e-05,0.00010930520118319472,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,0.0756,0.0,1.0,1.7245993818153558e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Hybrid v1,-0.2938,0.0,-1.0,1.7278603148724103e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.0692,0.0,1.0,1.7213435893906393e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs IF_Default,0.0018,180.0,0.0476,0.8287819663707965,0.8287819663707965,False
+A_1_24,High+,alerts_per_week,Hybrid v3 vs IF_Tuned,0.2573,0.0,1.0,1.732216233144114e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs IF_Window,0.095,1.0,0.9957,1.9137405214875495e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs LOF_Default,-0.2414,0.0,-1.0,1.732216233144114e-06,2.065612307268767e-05,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs LOF_Tuned,0.0492,46.5,0.8,0.00013002069095701484,0.00026004138191402967,True
+A_1_24,High+,alerts_per_week,Hybrid v3 vs LOF_Window,-0.2986,0.0,-1.0,1.7311263949197288e-06,2.065612307268767e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Layer 1,0.7083,0.0,1.0,1.678421145178411e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v1,0.17,0.0,1.0,1.679483202276532e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0011,0.0,1.0,0.15729920705028502,0.15729920705028502,False
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,0.0689,1.5,0.9935,1.9470665983091362e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Hybrid v1,0.17,0.0,1.0,1.679483202276532e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,0.0667,1.5,0.9935,1.8739716551045823e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs IF_Default,0.5867,0.0,1.0,1.7040659206732472e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs IF_Tuned,0.6856,0.0,1.0,1.6890670049981201e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs IF_Window,0.5633,0.0,1.0,1.6752383396794872e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Default,0.4922,0.0,1.0,1.705141514598868e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Tuned,0.5994,0.0,1.0,1.6816090007658749e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Window,0.4561,0.0,1.0,1.7159286750586906e-06,2.0102860076153846e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs Layer 1,-0.395,0.0,-1.0,1.7256857880058036e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs Layer 2 v1,0.0081,167.5,0.2796,0.1809991330335038,0.1809991330335038,False
+B_25_32,Moderate+,specificity,Hybrid v3 vs Layer 2 v2,-0.021,0.0,-1.0,1.6954815515692352e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.1378,0.0,-1.0,1.7235135468062213e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs Hybrid v1,0.0321,9.5,0.9532,1.0461246311547358e-05,2.0922492623094715e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.1116,0.0,-1.0,1.7180929312456739e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs IF_Default,-0.3564,0.0,-1.0,1.7256857880058036e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs IF_Tuned,-0.3914,0.0,-1.0,1.726772765612998e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs IF_Window,-0.3629,0.0,-1.0,1.726772765612998e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs LOF_Default,-0.3127,0.0,-1.0,1.7311263949197288e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs LOF_Tuned,-0.3523,0.0,-1.0,1.7256857880058036e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,specificity,Hybrid v3 vs LOF_Window,-0.2934,0.0,-1.0,1.7224282827430733e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 1,2.7653,0.0,1.0,1.7289484360195754e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v1,-0.0564,165.5,-0.2882,0.16804396997961724,0.16804396997961724,False
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.147,0.0,1.0,1.6954815515692352e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,0.9647,0.0,1.0,1.726772765612998e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid v1,-0.2247,9.5,-0.9532,1.0481963420522423e-05,2.0963926841044847e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.781,0.0,1.0,1.7235135468062213e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Default,2.4948,0.0,1.0,1.7300371292901245e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Tuned,2.7397,0.0,1.0,1.7278603148724103e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Window,2.5402,0.0,1.0,1.7289484360195754e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Default,2.1887,0.0,1.0,1.7311263949197288e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Tuned,2.4664,0.0,1.0,1.7289484360195754e-06,2.0345778618830824e-05,True
+B_25_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Window,2.0537,0.0,1.0,1.7300371292901245e-06,2.0345778618830824e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs Layer 1,0.5628,0.0,1.0,1.682672742622478e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs Layer 2 v1,0.2867,0.0,1.0,1.7224282827430733e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0,0.0,0.0,1.0,1.0,False
+B_25_32,High+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,-0.0144,77.0,-0.5262,0.020622228287508797,0.06186668486252639,False
+B_25_32,High+,sensitivity,Hybrid v3 vs Hybrid v1,0.2867,0.0,1.0,1.7224282827430733e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,-0.0144,77.0,-0.5262,0.020622228287508797,0.06186668486252639,False
+B_25_32,High+,sensitivity,Hybrid v3 vs IF_Default,0.3689,0.0,1.0,1.6997692098403253e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs IF_Tuned,0.4678,0.0,1.0,1.6944110497108883e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs IF_Window,0.3456,0.0,1.0,1.7159286750586906e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs LOF_Default,0.2744,0.0,1.0,1.7202594665136766e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs LOF_Tuned,0.3817,0.0,1.0,1.6976242500698797e-06,2.0192072911469735e-05,True
+B_25_32,High+,sensitivity,Hybrid v3 vs LOF_Window,0.2383,0.0,1.0,1.7224282827430733e-06,2.0192072911469735e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs Layer 1,-0.1621,0.0,-1.0,1.7213435893906393e-06,2.065612307268767e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs Layer 2 v1,-0.0089,135.0,-0.4194,0.044760371123188814,0.2685622267391329,False
+B_25_32,High+,specificity,Hybrid v3 vs Layer 2 v2,0.0,0.0,0.0,1.0,1.0,False
+B_25_32,High+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.0024,130.5,-0.3571,0.09837075189015403,0.29511225567046206,False
+B_25_32,High+,specificity,Hybrid v3 vs Hybrid v1,-0.0089,135.0,-0.4194,0.044760371123188814,0.2685622267391329,False
+B_25_32,High+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.0024,130.5,-0.3571,0.09837075189015403,0.29511225567046206,False
+B_25_32,High+,specificity,Hybrid v3 vs IF_Default,-0.072,0.0,-1.0,1.7235135468062213e-06,2.065612307268767e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs IF_Tuned,-0.107,0.0,-1.0,1.726772765612998e-06,2.065612307268767e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs IF_Window,-0.0784,0.0,-1.0,1.7289484360195754e-06,2.065612307268767e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs LOF_Default,-0.0282,18.5,-0.9204,1.0686813071764912e-05,7.480769150235438e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs LOF_Tuned,-0.0679,0.0,-1.0,1.7224282827430733e-06,2.065612307268767e-05,True
+B_25_32,High+,specificity,Hybrid v3 vs LOF_Window,-0.009,139.0,-0.4022,0.0543986662396165,0.2685622267391329,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Layer 1,1.1344,0.0,1.0,1.7213435893906393e-06,2.065612307268767e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Layer 2 v1,0.0622,133.0,0.428,0.0406704064055809,0.24402243843348542,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.0,0.0,0.0,1.0,1.0,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,0.0169,133.5,0.3424,0.11329890159391812,0.3398967047817544,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Hybrid v1,0.0622,133.0,0.428,0.0406704064055809,0.24402243843348542,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.0169,133.5,0.3424,0.11329890159391812,0.3398967047817544,False
+B_25_32,High+,alerts_per_week,Hybrid v3 vs IF_Default,0.5038,0.0,1.0,1.7300371292901245e-06,2.065612307268767e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs IF_Tuned,0.7487,0.0,1.0,1.7289484360195754e-06,2.065612307268767e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs IF_Window,0.5491,0.0,1.0,1.7300371292901245e-06,2.065612307268767e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs LOF_Default,0.1977,18.5,0.9204,1.0727050610823088e-05,7.508935427576161e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs LOF_Tuned,0.4753,0.0,1.0,1.7289484360195754e-06,2.065612307268767e-05,True
+B_25_32,High+,alerts_per_week,Hybrid v3 vs LOF_Window,0.0627,139.0,0.4022,0.0543986662396165,0.24402243843348542,False
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Layer 1,0.5297,0.0,1.0,1.7040659206732472e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v1,0.0731,0.0,1.0,1.6805458207281375e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0043,0.0,1.0,0.0011709537799666039,0.0011709537799666039,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,0.0454,0.0,1.0,1.678421145178411e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Hybrid v1,0.0695,0.0,1.0,1.6858673414334802e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,0.0398,0.0,1.0,1.6837370465306977e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs IF_Default,0.4245,0.0,1.0,1.7289484360195754e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs IF_Tuned,0.5591,0.0,1.0,1.7062176754796548e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs IF_Window,0.4073,0.0,1.0,1.7137666960733877e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Default,0.3082,0.0,1.0,1.7170105183845441e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Tuned,0.4892,0.0,1.0,1.7137666960733877e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,sensitivity,Hybrid v3 vs LOF_Window,0.3191,0.0,1.0,1.7191759138770554e-06,2.014105374214093e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Layer 1,-0.3008,0.0,-1.0,1.732216233144114e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Layer 2 v1,-0.0259,3.0,-0.9871,2.3476502077785057e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Layer 2 v2,-0.083,0.0,-1.0,1.7289484360195754e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.2095,0.0,-1.0,1.732216233144114e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Hybrid v1,0.0494,0.0,1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.1077,0.0,-1.0,1.7311263949197288e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs IF_Default,-0.3603,0.0,-1.0,1.7311263949197288e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs IF_Tuned,-0.3964,0.0,-1.0,1.7289484360195754e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs IF_Window,-0.3719,0.0,-1.0,1.732216233144114e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs LOF_Default,-0.3234,0.0,-1.0,1.732216233144114e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs LOF_Tuned,-0.3644,0.0,-1.0,1.7278603148724103e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,specificity,Hybrid v3 vs LOF_Window,-0.3125,0.0,-1.0,1.7333066441991056e-06,1.9006463463596515e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 1,2.1053,0.0,1.0,1.7289484360195754e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v1,0.1814,3.0,0.9871,2.350534129999123e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.5813,0.0,1.0,1.7191759138770554e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,1.4662,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid v1,-0.3459,0.0,-1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.754,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Default,2.5219,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Tuned,2.7748,0.0,1.0,1.7289484360195754e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs IF_Window,2.6036,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Default,2.2636,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Tuned,2.5511,0.0,1.0,1.7278603148724103e-06,1.891093505264761e-05,True
+C_1_32,Moderate+,alerts_per_week,Hybrid v3 vs LOF_Window,2.1877,0.0,1.0,1.732216233144114e-06,1.891093505264761e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs Layer 1,0.5273,0.0,1.0,1.7137666960733877e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs Layer 2 v1,0.2092,0.0,1.0,1.7137666960733877e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs Layer 2 v2,0.0,0.0,0.0,1.0,1.0,False
+C_1_32,High+,sensitivity,Hybrid v3 vs Fuzzy_Tuned,-0.0034,125.0,-0.3386,0.12055307661000926,0.3616592298300278,False
+C_1_32,High+,sensitivity,Hybrid v3 vs Hybrid v1,0.1849,0.0,1.0,1.7105279932400777e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs Hybrid Fuzzy,-0.0034,125.0,-0.3386,0.12055307661000926,0.3616592298300278,False
+C_1_32,High+,sensitivity,Hybrid v3 vs IF_Default,0.2892,0.0,1.0,1.7256857880058036e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs IF_Tuned,0.4239,0.0,1.0,1.6922717396102948e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs IF_Window,0.272,0.0,1.0,1.726772765612998e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs LOF_Default,0.1729,0.0,1.0,1.707294403549849e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs LOF_Tuned,0.354,0.0,1.0,1.7256857880058036e-06,2.0307260875323538e-05,True
+C_1_32,High+,sensitivity,Hybrid v3 vs LOF_Window,0.1839,0.0,1.0,1.7094495621956692e-06,2.0307260875323538e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Layer 1,-0.0999,0.0,-1.0,1.7213435893906393e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Layer 2 v1,0.0292,0.0,1.0,1.7256857880058036e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Layer 2 v2,-0.0007,0.0,-1.0,3.7137303195397784e-05,3.7137303195397784e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Fuzzy_Tuned,-0.0088,0.0,-1.0,2.547588398087019e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Hybrid v1,0.0298,0.0,1.0,1.7202594665136766e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs Hybrid Fuzzy,-0.0081,3.0,-0.9871,2.3289762857803493e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs IF_Default,-0.0174,1.5,-0.9935,2.01248999912222e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs IF_Tuned,-0.0536,0.0,-1.0,1.732216233144114e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs IF_Window,-0.0291,0.0,-1.0,1.7278603148724103e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs LOF_Default,0.0195,0.0,1.0,1.732216233144114e-06,1.8922854131650444e-05,True
+C_1_32,High+,specificity,Hybrid v3 vs LOF_Tuned,-0.0216,0.0,-1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+C_1_32,High+,specificity,Hybrid v3 vs LOF_Window,0.0303,0.0,1.0,1.7289484360195754e-06,1.8922854131650444e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Layer 1,0.6994,0.0,1.0,1.726772765612998e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Layer 2 v1,-0.2047,0.0,-1.0,1.726772765612998e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Layer 2 v2,0.0047,0.0,1.0,3.7760401729130956e-05,3.7760401729130956e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Fuzzy_Tuned,0.0615,0.0,1.0,2.5527446889909943e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Hybrid v1,-0.2085,0.0,-1.0,1.7289484360195754e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs Hybrid Fuzzy,0.0567,3.0,0.9871,2.341891182724113e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs IF_Default,0.122,1.5,0.9935,2.0175010279157152e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs IF_Tuned,0.375,0.0,1.0,1.7333066441991056e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs IF_Window,0.2038,0.0,1.0,1.7289484360195754e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs LOF_Default,-0.1362,0.0,-1.0,1.7311263949197288e-06,1.899450042174298e-05,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs LOF_Tuned,0.1512,0.0,1.0,1.862645149230957e-09,2.2351741790771484e-08,True
+C_1_32,High+,alerts_per_week,Hybrid v3 vs LOF_Window,-0.2121,0.0,-1.0,1.7333066441991056e-06,1.899450042174298e-05,True

@@ -300,7 +300,8 @@ def analyze_pareto_frontier(df_summary: pd.DataFrame) -> Dict[str, Any]:
         },
         "recommendation_rationale": (
             "Configuration (contamination=0.05, n_estimators=100) resides on the empirical Pareto frontier, "
-            "achieving robust AUC while keeping per-fit execution time well within single-digit milliseconds (<5ms). "
+            "achieving robust AUC; note that the reported avg_fit_ms (~270.9 ms) reflects whole-evaluation "
+            "seed-task time divided by (24 x 68 = 1,632) evaluations (not isolated single-fit time, see results/SWEEP_NOTE.md). "
             "Higher contamination (0.10, 0.15) substantially degrades specificity without clinically meaningful "
             "sensitivity improvements, whereas lower tree counts (30, 50) introduce Monte Carlo variance in "
             "decision boundary partitioning across seeds."

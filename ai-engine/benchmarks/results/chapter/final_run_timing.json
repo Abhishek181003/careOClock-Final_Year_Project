@@ -1,0 +1,6 @@
+{
+  "total_wall_clock_sec": 49.77,
+  "ml_32personas_30seeds_sec": 1406.31,
+  "freeze_sha256": "e8c72da22d5d0a72541853bc48de5779a6c3648d4648ec2f42b9d5bad6938ce7",
+  "git_commit": "57dd73c93e975776decdfd55fb52951f9424351d"
+}

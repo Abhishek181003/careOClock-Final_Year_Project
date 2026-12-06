@@ -107,6 +107,47 @@ def test_care_symptoms_scoring():
     assert "chest_pain" in esc
 
 
+def test_out_of_vocabulary_symptoms_ignored_by_layer1():
+    """Verify symptom strings outside the closed 7-symptom vocabulary are ignored by Layer 1."""
+    # Personas 11, 12, 19, and 20 emit "fatigue" and "headache" outside CLINICAL_SYMPTOMS
+    pts, esc = score_symptoms(["fatigue", "headache", "unknown_symptom"])
+    assert pts == 0
+    assert esc == []
+
+    # Mixed valid + out-of-vocabulary only counts valid closed-vocabulary symptoms
+    pts_mixed, esc_mixed = score_symptoms(["fatigue", "dyspnea", "headache"])
+    assert pts_mixed == 1
+    assert esc_mixed == []
+
+    base_reading = VitalsReading(
+        patientId="pat-vocab-test",
+        systolicBp=120.0,
+        diastolicBp=78.0,
+        heartRate=70.0,
+        spo2=97.0,
+        temperatureC=36.6,
+        respirationRate=16.0,
+        symptomFlags=[],
+    )
+    oov_reading = VitalsReading(
+        patientId="pat-vocab-test",
+        systolicBp=120.0,
+        diastolicBp=78.0,
+        heartRate=70.0,
+        spo2=97.0,
+        temperatureC=36.6,
+        respirationRate=16.0,
+        symptomFlags=["fatigue", "headache"],
+    )
+    res_base = compute_home_news(base_reading)
+    res_oov = compute_home_news(oov_reading)
+    assert res_oov.care_component_points["symptoms"] == 0
+    assert res_oov.layer1_tier == res_base.layer1_tier
+    assert res_oov.care_additions_subtotal == res_base.care_additions_subtotal
+    assert res_oov.escalators_triggered == res_base.escalators_triggered
+    assert res_oov.plain_language_reason == res_base.plain_language_reason
+
+
 def test_care_adherence_scoring():
     pts, _ = score_adherence(None)
     assert pts == 0
